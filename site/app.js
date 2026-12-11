@@ -33,16 +33,80 @@ async function carregaMeta() {
 }
 
 /* ---------------- página inicial ---------------- */
-function paginaInicial(meta) {
+// Tira o começo burocrático repetido ("Indica ao Executivo Municipal a necessidade de…") só para a vitrine da capa.
+const resumoCurto = (e) => {
+  const x = String(e || "").replace(/^\s*indica\s+(ao|à)\s+(exmo\.?\s+sr\.?\s+)?(prefeito\s+municipal|poder\s+executivo(\s+municipal)?|executivo(\s+municipal)?)\s*(a\s+necessidade\s+(de|da|do|das|dos)\s+)?/i, "").trim();
+  return x ? x[0].toUpperCase() + x.slice(1) : e;
+};
+const corTema = (t) => `--cor: var(--t-${t || "outros"})`;
+const fmtQuando = (iso) => {
+  const dt = new Date(iso);
+  const hoje = new Date();
+  const dia = dt.toDateString() === hoje.toDateString() ? "hoje" : dt.toLocaleDateString("pt-BR", { day: "numeric", month: "long" });
+  return `${dia} às ${dt.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })}`;
+};
+
+async function paginaInicial(meta) {
   document.title = "Radar Petrópolis — o que faz cada vereador";
-  const [ini, fim] = meta.periodo_propostas;
+  const [ini] = meta.periodo_propostas;
+  let R = null;
+  try { R = await (await fetch("dados/resumo.json", { cache: "no-cache" })).json(); } catch { R = null; }
+  const soma = (k) => meta.vereadores.reduce((s, v) => s + (v.categorias?.[k] ? v.categorias[k].lista + v.categorias[k].sem_lista : 0), 0);
+  const total = meta.vereadores.reduce((s, v) => s + totalOficial(v), 0);
+  const tNome = R ? Object.fromEntries(R.temas.map((t) => [t.chave, t.nome])) : {};
+  const nomes = Object.fromEntries(meta.vereadores.map((v) => [v.slug, v.nome]));
+  const temas = R ? Object.entries(R.temas_total).sort((a, b) => b[1] - a[1]).slice(0, 8) : [];
+  const maxTema = temas.length ? temas[0][1] : 1;
   $app.innerHTML = `
-    <h1>O que faz cada vereador de Petrópolis</h1>
-    <p>Tudo o que os vereadores apresentaram na Câmara desde ${fmtData(ini)}, com dados oficiais e link para a fonte. Toque num nome para ver a ficha.</p>
+    <section class="capa">
+      <div class="capa-texto">
+      <span class="selo"><span class="ponto"></span>Dados oficiais · conferidos ${fmtQuando(meta.atualizado_em)}</span>
+      <h1 class="logotipo"><span class="l1">Radar</span><span class="l2">Petrópolis</span></h1>
+      <p class="lema"><strong>Raio-X da Câmara de Petrópolis-RJ.</strong> O que cada vereador apresentou desde a posse, com o link oficial de cada número.</p>
+      </div>
+      <div class="painel">
+        <div class="rot">Propostas apresentadas pelos ${meta.vereadores.length} vereadores</div>
+        <div class="gigante">${fmtN(total)}</div>
+        <div class="pe">desde ${fmtData(ini)} · total publicado pela Câmara no perfil de cada vereador</div>
+      </div>
+      <div class="numeros">
+        <a class="numero c1" href="#/bairros"><b>${fmtN(soma("pedidos"))}</b><span>pedidos de melhoria nos bairros</span></a>
+        <a class="numero c2" href="#/regra"><b>${fmtN(soma("cobrancas"))}</b><span>perguntas e cobranças ao Prefeito</span></a>
+        <a class="numero c3" href="#/regra"><b>${fmtN(soma("homenagens"))}</b><span>homenagens, nomes e datas</span></a>
+        <a class="numero c4" href="#/regra"><b>${fmtN(soma("leis"))}</b><span>propostas de lei e regras</span></a>
+      </div>
+    </section>
+
+    <p class="sobretitulo">Comece por aqui</p>
+    <h2>O que pediram pelo seu bairro?</h2>
+    <div class="caixa-bairro">
+      <form id="fb" role="search">
+        <label for="qb" class="mudo" hidden>Rua ou bairro</label>
+        <input id="qb" class="busca" type="search" placeholder="Digite sua rua ou seu bairro" autocomplete="off">
+        <button class="botao" type="submit">Buscar</button>
+      </form>
+      ${R ? `<div class="fichas">${R.top_bairros.map(([b, n]) => `<a href="#/bairro/${encodeURIComponent(b)}">${esc(b)}<small>${fmtN(n)}</small></a>`).join("")}</div>` : ""}
+      ${temas.length ? `<ul class="barras">${temas.map(([t, n]) => `
+        <li style="${corTema(t)}"><span>${esc(tNome[t])}</span><b>${fmtN(n)}</b><span class="trilho"><i style="width:${Math.max(3, (n / maxTema) * 100).toFixed(1)}%"></i></span></li>`).join("")}</ul>
+      <p class="mudo" style="margin:10px 0 0">Assunto dos pedidos de melhoria ao Prefeito, lido do resumo oficial de cada um.</p>` : ""}
+    </div>
+
+    ${R?.recentes?.length ? `
+    <p class="sobretitulo">Acabou de chegar</p>
+    <h2>Os pedidos mais recentes</h2>
+    <ul class="feed">${R.recentes.map((p) => `
+      <li style="${corTema(p.t)}">${esc(resumoCurto(p.e))}
+        <div class="linha-meta"><span class="etq" style="${corTema(p.t)}">${esc(tNome[p.t])}</span>
+          <span>${fmtData(p.d.slice(0, 10))}</span><span>Indicação nº ${esc(p.n)}</span>
+          <a href="#/v/${esc(p.v)}">${esc(nomes[p.v] || "")}</a>
+          <a class="fonte" href="${esc(p.u)}" target="_blank" rel="noopener">Abrir na Câmara ↗</a></div></li>`).join("")}</ul>
+    <p><a href="#/bairros">Ver todos os pedidos por rua e bairro →</a></p>` : ""}
+
+    <p class="sobretitulo">Os ${meta.vereadores.length} vereadores</p>
+    <h2>Quem é quem na Câmara</h2>
     <div class="aviso">
       <p><strong>Presença e votos:</strong> a Câmara não publica, em formato aberto, a presença nem o voto de cada vereador desde novembro de 2024. Por isso este site mostra esses números só da legislatura passada (2021–2024). Quando a Câmara publicar os dados atuais, eles aparecerão aqui.</p>
     </div>
-    <a class="destaque" href="#/bairros"><strong>Pedidos para o seu bairro →</strong><br><span class="mudo">Procure sua rua e veja quem pediu melhorias ali.</span></a>
     <label for="busca" class="mudo">Procurar por nome ou partido</label>
     <input id="busca" class="busca" type="search" placeholder="Ex.: Júlia, PSD…" autocomplete="off">
     <ul class="lista" id="lista"></ul>
@@ -64,6 +128,11 @@ function paginaInicial(meta) {
   };
   desenha();
   document.getElementById("busca").addEventListener("input", (e) => desenha(e.target.value));
+  document.getElementById("fb").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const q = document.getElementById("qb").value.trim();
+    location.hash = q ? `#/bairros?q=${encodeURIComponent(q)}` : "#/bairros";
+  });
 }
 
 /* ---------------- ficha do vereador ---------------- */
@@ -204,7 +273,7 @@ async function carregaLocais() {
   return LOCAIS;
 }
 const itemPedido = (L, p) => `
-  <li><span class="meta">${fmtData(p.d.slice(0, 10))} · <a href="#/v/${esc(p.v)}">${esc(L.nomes[p.v])}</a> · Indicação nº ${esc(p.n)}${p.b ? ` · ${esc(p.b)}` : ""} · ${esc(L.temaNome[p.t])}</span>
+  <li><span class="meta"><span class="etq" style="${corTema(p.t)}">${esc(L.temaNome[p.t])}</span> ${fmtData(p.d.slice(0, 10))} · <a href="#/v/${esc(p.v)}">${esc(L.nomes[p.v])}</a> · Indicação nº ${esc(p.n)}${p.b ? ` · ${esc(p.b)}` : ""}</span>
     ${esc(p.e)} <a href="${esc(p.u)}" target="_blank" rel="noopener">ver na Câmara ↗</a></li>`;
 
 // Lista com "mostrar mais", reaproveitada nas páginas de bairro e de busca.
@@ -244,10 +313,12 @@ async function paginaBairros() {
     <div id="bairros">
       <h2>Bairros</h2>
       <p class="mudo">Número de pedidos que citam cada bairro. <a href="#/repetidos">Ver ruas com vários pedidos sobre o mesmo assunto →</a></p>
-      <ul class="bairros">${bairros.map(([b, g]) => `<li><a href="#/bairro/${encodeURIComponent(b)}">${esc(b)}</a> <span class="mudo">${fmtN(g.total)}</span></li>`).join("")}</ul>
+      <ul class="bairros">${bairros.map(([b, g]) => `<li><a href="#/bairro/${encodeURIComponent(b)}">${esc(b)}</a><span class="mudo">${fmtN(g.total)}</span></li>`).join("")}</ul>
     </div>
     <p class="mudo">O bairro e a rua são lidos do resumo oficial de cada pedido. Foi possível identificar o bairro em ${fmtN(c.com_bairro)} de ${fmtN(c.pedidos)} pedidos e a rua em ${fmtN(c.com_rua)}. Quando o resumo não diz, o pedido aparece só na busca por palavra. <a href="#/regra">Como separamos</a>.</p>`;
   const $q = document.getElementById("q"), $t = document.getElementById("tema");
+  const qInicial = new URLSearchParams(location.hash.split("?")[1] || "").get("q");
+  if (qInicial) $q.value = qInicial;
   const busca = () => {
     const q = semAcento($q.value.trim()), t = $t.value;
     const ativo = q.length >= 3 || t;
@@ -261,6 +332,7 @@ async function paginaBairros() {
   let tm;
   $q.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(busca, 250); });
   $t.addEventListener("change", busca);
+  if (qInicial) busca();
 }
 
 async function paginaBairro(nome) {
@@ -383,7 +455,7 @@ async function rota() {
     else if (h.startsWith("#/bairros")) await paginaBairros();
     else if (h.startsWith("#/bairro/")) await paginaBairro(decodeURIComponent(h.slice(9)));
     else if (h.startsWith("#/repetidos")) await paginaRepetidos(decodeURIComponent(h.slice(12)));
-    else paginaInicial(meta);
+    else await paginaInicial(meta);
     window.scrollTo(0, 0);
     $app.focus({ preventScroll: true });
   } catch (e) {

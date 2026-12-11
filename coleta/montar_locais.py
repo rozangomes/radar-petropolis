@@ -71,6 +71,19 @@ def montar():
                       "com_rua": sum(1 for x in pedidos if x["r"])},
     }
     (DADOS / "locais.json").write_text(json.dumps(saida, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+    # Resumo pequeno para a página inicial (o arquivo completo tem ~4,5 MB).
+    temas_total = defaultdict(int)
+    for x in pedidos:
+        temas_total[x["t"]] += 1
+    resumo = {
+        "temas": saida["temas"],
+        "temas_total": dict(temas_total),
+        "top_bairros": sorted(((b, g["total"]) for b, g in por_bairro.items()), key=lambda t: -t[1])[:10],
+        "recentes": [{k: x[k] for k in ("v", "d", "n", "u", "e", "b", "t")} for x in pedidos[:6]],
+        "cobertura": saida["cobertura"],
+    }
+    (DADOS / "resumo.json").write_text(json.dumps(resumo, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return saida
 
 
