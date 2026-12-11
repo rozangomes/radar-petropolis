@@ -83,7 +83,11 @@ h2 { font-size: clamp(1.3rem, 3.6vw, 1.6rem); line-height: 1.2; margin: 38px 0 1
 .painel::after { content: ""; position: absolute; right: -40px; top: -40px; width: 180px; height: 180px; border-radius: 50%; border: 2px solid rgba(200, 150, 46, .25); box-shadow: 0 0 0 28px rgba(200, 150, 46, .06), 0 0 0 56px rgba(200, 150, 46, .04); }
 .painel .rot { font: 700 .75rem/1.2 var(--corpo); letter-spacing: .1em; text-transform: uppercase; color: var(--ouro); }
 .painel .gigante { font: 900 clamp(2.8rem, 12vw, 4.4rem)/1 var(--titulo); letter-spacing: -.03em; margin: 8px 0 6px; font-variant-numeric: tabular-nums; }
-.painel .pe { font-size: .88rem; opacity: .8; position: relative; }
+.painel .pe { font-size: .88rem; opacity: .85; position: relative; }
+.painel .pe a { color: var(--ouro-claro); }
+.painel .gigante.dinheiro { font-size: clamp(2.2rem, 9.5vw, 3.4rem); }
+.painel-linha { position: relative; margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(251, 248, 242, .18); font-size: .9rem; opacity: .9; }
+.painel-linha b { font: 800 1.35rem/1 var(--titulo); color: var(--ouro); margin-right: 4px; }
 .numeros { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 10px 0 0; }
 @media (min-width: 680px) { .numeros { grid-template-columns: repeat(4, 1fr); } }
 .numero { background: var(--cartao); border: 1px solid var(--linha); border-radius: var(--raio); padding: 14px; text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s; }

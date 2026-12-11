@@ -245,8 +245,22 @@ def reaproveitar_sapl(vereadores, velho):
     return True
 
 
+def resumo_salarios(vereadores):
+    com = [v["salario"] for v in vereadores if v.get("salario")]
+    if not com:
+        return None
+    meses = sorted({m for s in com for m in s["meses"]})
+    return {
+        "total_bruto": round(sum(s["total_bruto"] for s in com), 2),
+        "primeiro_mes": meses[0], "ultimo_mes": meses[-1],
+        "subsidio_atual": max((s["subsidio_atual"] or 0) for s in com),
+        "fonte": com[0]["fonte"],
+    }
+
+
 # ---------------------------------------------------------------- main
 def main():
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
     sem_sapl = "--sem-sapl" in sys.argv
     velho = anterior()
     agora = datetime.now(timezone.utc).astimezone()
@@ -281,9 +295,23 @@ def main():
     else:
         print("3/3 historico SAPL 2021-2024")
         sapl_historico(vereadores)
+    print("4/4 salarios (Portal da Transparencia da Camara)")
+    salarios_ok = False
+    try:
+        from salarios import aplicar as aplicar_salarios, PORTAL
+        sobra = aplicar_salarios(vereadores, ANOS_ATUAIS)
+        salarios_ok = sum(1 for v in vereadores if v.get("salario")) >= len(vereadores) - 2
+        if sobra:
+            print("   no portal, sem par no SICAM:", ", ".join(sobra))
+    except Exception as e:  # o portal fora do ar não deve impedir a atualização das propostas
+        print("   AVISO: salarios nao coletados:", e)
+    if not salarios_ok and velho:
+        antigos = {v["slug"]: v.get("salario") for v in velho["vereadores"]}
+        for v in vereadores:
+            v["salario"] = antigos.get(v["slug"])
+        print("   salarios reaproveitados da ultima coleta")
     conferir(vereadores, velho)
 
-    sys.path.insert(0, str(Path(__file__).resolve().parent))
     from classificar import aplicar, CATEGORIAS
     aplicar(vereadores, pacotes)
 
@@ -295,6 +323,7 @@ def main():
         "periodo_propostas": [f"{ANOS_ATUAIS[0]}-01-01", agora.date().isoformat()],
         "fontes": {"sicam": f"{SICAM}/areapublica/", "sapl": SAPL},
         "categorias": [{"chave": c, "nome": n, "explica": e} for c, n, e in CATEGORIAS],
+        "salarios": resumo_salarios(vereadores),
         "vereadores": vereadores,
     }
     (SAIDA / "vereadores.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")

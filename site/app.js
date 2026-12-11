@@ -11,6 +11,9 @@ const cache = {};
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmtN = (n) => Number(n).toLocaleString("pt-BR");
+const fmtR = (n) => Number(n).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const fmtMes = (ym) => { const [a, m] = ym.split("-"); return `${MESES[+m - 1]}/${a}`; };
 const fmtData = (iso) => { const [a, m, d] = iso.split("-"); return `${d}/${m}/${a}`; };
 const semAcento = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const totalOficial = (v) => v.perfil_oficial_mandato?.total ?? v.propostas_total;
@@ -53,6 +56,7 @@ async function paginaInicial(meta) {
   try { R = await (await fetch("dados/resumo.json", { cache: "no-cache" })).json(); } catch { R = null; }
   const soma = (k) => meta.vereadores.reduce((s, v) => s + (v.categorias?.[k] ? v.categorias[k].lista + v.categorias[k].sem_lista : 0), 0);
   const total = meta.vereadores.reduce((s, v) => s + totalOficial(v), 0);
+  const S = meta.salarios;
   const tNome = R ? Object.fromEntries(R.temas.map((t) => [t.chave, t.nome])) : {};
   const nomes = Object.fromEntries(meta.vereadores.map((v) => [v.slug, v.nome]));
   const temas = R ? Object.entries(R.temas_total).sort((a, b) => b[1] - a[1]).slice(0, 8) : [];
@@ -65,9 +69,13 @@ async function paginaInicial(meta) {
       <p class="lema"><strong>Raio-X da Câmara de Petrópolis-RJ.</strong> O que cada vereador apresentou desde a posse, com o link oficial de cada número.</p>
       </div>
       <div class="painel">
-        <div class="rot">Propostas apresentadas pelos ${meta.vereadores.length} vereadores</div>
+        ${S ? `<div class="rot">Salário pago aos vereadores desde a posse</div>
+        <div class="gigante dinheiro">${fmtR(S.total_bruto)}</div>
+        <div class="pe">valor bruto da folha oficial da Câmara, de ${fmtMes(S.primeiro_mes)} a ${fmtMes(S.ultimo_mes)} · subsídio atual: ${fmtR(S.subsidio_atual)} por mês · <a href="${esc(S.fonte)}" target="_blank" rel="noopener">ver no Portal da Transparência ↗</a></div>
+        <div class="painel-linha"><b>${fmtN(total)}</b> propostas apresentadas no mesmo período, segundo o perfil oficial de cada vereador</div>`
+        : `<div class="rot">Propostas apresentadas pelos ${meta.vereadores.length} vereadores</div>
         <div class="gigante">${fmtN(total)}</div>
-        <div class="pe">desde ${fmtData(ini)} · total publicado pela Câmara no perfil de cada vereador</div>
+        <div class="pe">desde ${fmtData(ini)} · total publicado pela Câmara no perfil de cada vereador</div>`}
       </div>
       <div class="numeros">
         <a class="numero c1" href="#/bairros"><b>${fmtN(soma("pedidos"))}</b><span>pedidos de melhoria nos bairros</span></a>
@@ -133,6 +141,30 @@ async function paginaInicial(meta) {
     const q = document.getElementById("qb").value.trim();
     location.hash = q ? `#/bairros?q=${encodeURIComponent(q)}` : "#/bairros";
   });
+}
+
+/* ---------------- salário (folha oficial) ---------------- */
+function blocoSalario(v) {
+  const s = v.salario;
+  if (!s) return "";
+  const meses = Object.entries(s.meses);
+  const saiu = s.periodos.every(([, fim]) => fim);
+  const periodos = s.periodos.map(([i, f]) => `${fmtData(i)} a ${f ? fmtData(f) : "hoje"}`).join("; ");
+  return `
+    <h2>Salário</h2>
+    <div class="resumo">
+      <div class="caixa"><div class="rot">Salário bruto recebido</div>
+        <div class="grande-num"><a href="${esc(s.fonte)}" target="_blank" rel="noopener">${fmtR(s.total_bruto)}</a></div>
+        <div class="mudo">de ${fmtMes(meses[0][0])} a ${fmtMes(s.ultimo_mes)}, em ${meses.length} ${meses.length === 1 ? "mês" : "meses"} pagos</div></div>
+      <div class="caixa"><div class="rot">${saiu ? "Último subsídio mensal" : "Subsídio mensal atual"}</div>
+        <div class="grande-num"><a href="${esc(s.fonte)}" target="_blank" rel="noopener">${fmtR(s.subsidio_atual)}</a></div>
+        <div class="mudo">valor fixo do cargo, igual para todos os vereadores</div></div>
+    </div>
+    <p class="mudo">Período no cargo, segundo a folha da Câmara: ${periodos}.${saiu ? " Não está mais no cargo." : ""}</p>
+    <details class="tipo"><summary><span>Mês a mês</span><span class="qtd">${meses.length}</span></summary>
+      <table class="votos" style="margin:0 16px 14px;width:calc(100% - 32px)">${meses.slice().reverse().map(([m, val]) => `<tr><td>${fmtMes(m)}</td><td>${fmtR(val)}</td></tr>`).join("")}</table>
+    </details>
+    <p class="mudo">Fonte: folha de pagamento no <a href="${esc(s.fonte)}" target="_blank" rel="noopener">Portal da Transparência da Câmara</a>. Valores brutos, antes dos descontos de imposto e previdência. Mês com valor diferente do subsídio pode ter pagamento proporcional (entrada, saída ou licença) ou adicional por cargo na Mesa Diretora.</p>`;
 }
 
 /* ---------------- ficha do vereador ---------------- */
@@ -203,6 +235,7 @@ async function paginaFicha(meta, slug) {
         <div class="mudo">de autoria dele(a), segundo a Câmara</div></div>` : ""}
     </div>
     <p class="mudo">Com lista pública desde ${fmtData(ini)}: ${fmtN(v.propostas_total)} (${anos.map(([a, n]) => `${a}: ${fmtN(n)}`).join(" · ")})${coautor > 0 ? `, das quais ${fmtN(coautor)} assinadas junto com outros` : ""}.</p>
+    ${blocoSalario(v)}
     ${v.propostas_total === 0 ? `<div class="aviso"><p>O sistema da Câmara não mostra propostas com o nome deste(a) vereador(a) no período. Isso pode acontecer por licença, posse como suplente ou registro no sistema, e <strong>não significa, sozinho, falta de trabalho</strong>.</p></div>` : ""}
     <h2>Separado por assunto</h2>
     <p class="mudo">Toque em cada grupo para ver a lista. Cada proposta tem link para a página oficial. <a href="#/regra">Como separamos?</a></p>
