@@ -1,0 +1,89 @@
+:root {
+  --texto: #1a1a1a;
+  --mudo: #5f6368;
+  --linha: #e4e6ea;
+  --fundo-suave: #f5f6f8;
+  --destaque: #c8102e;
+  --link: #0b57d0;
+  --aviso: #fff7e0;
+  --aviso-borda: #e8b100;
+  --raio: 12px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #fff; color: var(--texto);
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+a { color: var(--link); }
+main, .topo, .rodape { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+main:focus { outline: none; }
+
+.topo { padding-top: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--linha); }
+.marca { color: var(--texto); text-decoration: none; font-size: 1.25rem; letter-spacing: -.01em; }
+.marca strong { color: var(--destaque); }
+.sinal { color: var(--destaque); font-weight: 700; margin-right: 4px; }
+
+h1 { font-size: 1.6rem; line-height: 1.2; margin: 22px 0 8px; letter-spacing: -.01em; }
+h2 { font-size: 1.2rem; margin: 30px 0 10px; }
+.mudo { color: var(--mudo); font-size: .9rem; }
+.carregando { padding: 40px 0; color: var(--mudo); }
+
+.aviso { background: var(--aviso); border-left: 4px solid var(--aviso-borda); border-radius: 8px; padding: 12px 14px; margin: 16px 0; font-size: .95rem; }
+.aviso p { margin: 4px 0; }
+
+/* busca */
+.busca { width: 100%; font: inherit; padding: 12px 14px; border: 1px solid #c9ccd1; border-radius: var(--raio); margin: 8px 0 14px; }
+.busca:focus { outline: 2px solid var(--link); outline-offset: 1px; }
+
+/* lista de vereadores */
+.lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.cartao { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid var(--linha); border-radius: var(--raio); text-decoration: none; color: inherit; min-height: 72px; }
+.cartao:hover, .cartao:focus-visible { border-color: #9aa0a6; background: var(--fundo-suave); }
+.foto { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; background: var(--fundo-suave); flex: none; }
+.foto.grande { width: 96px; height: 96px; }
+.cartao .nome { font-weight: 650; }
+.cartao .partido, .ficha-topo .partido { color: var(--mudo); font-size: .9rem; }
+.cartao .mini { font-size: .8rem; color: var(--mudo); }
+.cartao .num { margin-left: auto; text-align: right; font-size: .85rem; color: var(--mudo); line-height: 1.2; }
+.cartao .num b { display: block; font-size: 1.25rem; color: var(--texto); }
+
+/* ficha */
+.voltar { display: inline-block; margin-top: 16px; text-decoration: none; }
+.ficha-topo { display: flex; gap: 14px; align-items: center; margin-top: 8px; }
+.ficha-topo h1 { margin: 0; }
+.contato { font-size: .92rem; margin: 10px 0 0; }
+.contato a { word-break: break-all; }
+
+.grande-num { font-size: 2.4rem; font-weight: 750; line-height: 1; }
+.resumo { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0; }
+.caixa { flex: 1 1 140px; border: 1px solid var(--linha); border-radius: var(--raio); padding: 12px; }
+.caixa .rot { font-size: .85rem; color: var(--mudo); }
+
+details.tipo { border: 1px solid var(--linha); border-radius: var(--raio); margin: 8px 0; }
+details.tipo > summary { cursor: pointer; padding: 12px 14px; list-style: none; display: flex; gap: 10px; align-items: baseline; }
+details.tipo > summary::-webkit-details-marker { display: none; }
+details.tipo > summary::before { content: "▸"; color: var(--mudo); }
+details.tipo[open] > summary::before { content: "▾"; }
+details.tipo .qtd { margin-left: auto; font-weight: 700; font-size: 1.1rem; }
+.explica { margin: 0 14px 10px; font-size: .92rem; color: var(--mudo); }
+.props { list-style: none; margin: 0; padding: 0 14px 6px; }
+.props li { border-top: 1px solid var(--linha); padding: 10px 0; font-size: .95rem; }
+.props .meta { font-size: .82rem; color: var(--mudo); display: block; margin-bottom: 2px; }
+.mais { margin: 4px 14px 14px; font: inherit; font-size: .95rem; padding: 8px 14px; border-radius: 8px; border: 1px solid #c9ccd1; background: #fff; cursor: pointer; }
+
+.votos { width: 100%; border-collapse: collapse; font-size: .95rem; margin-top: 6px; }
+.votos td { padding: 6px 0; border-bottom: 1px solid var(--linha); }
+.votos td:last-child { text-align: right; font-weight: 650; }
+
+.rodape { margin-top: 48px; padding-top: 16px; padding-bottom: 40px; border-top: 1px solid var(--linha); font-size: .88rem; color: var(--mudo); }
+
+/* Passo 4: bairros e ruas */
+.destaque { display: block; border: 2px solid var(--destaque); border-radius: var(--raio); padding: 12px 14px; margin: 16px 0; text-decoration: none; color: inherit; }
+.destaque:hover { background: var(--fundo-suave); }
+.props.solta { padding-left: 0; }
+.props.solta li, details.tipo .props li { list-style: none; }
+ul.bairros { list-style: none; padding: 0; columns: 2; column-gap: 24px; }
+ul.bairros li { padding: 4px 0; break-inside: avoid; }
+@media (min-width: 720px) { ul.bairros { columns: 3; } }
+select.busca { margin-bottom: 8px; }

@@ -1,0 +1,2639 @@
+{
+ "atualizado_em": "2026-12-11T17:06-03:00",
+ "periodo_propostas": [
+  "2025-01-01",
+  "2026-12-11"
+ ],
+ "fontes": {
+  "sicam": "https://petropolis.sicam.app/areapublica/",
+  "sapl": "https://sapl.petropolis.rj.leg.br"
+ },
+ "categorias": [
+  {
+   "chave": "pedidos",
+   "nome": "Pedidos de melhoria ao Prefeito",
+   "explica": "Indicações: pedidos para a Prefeitura consertar, construir ou cuidar de algo num bairro ou serviço. A Prefeitura não é obrigada a atender."
+  },
+  {
+   "chave": "cobrancas",
+   "nome": "Perguntas e cobranças",
+   "explica": "Requerimentos de informação: perguntas oficiais ao Prefeito, que tem prazo para responder."
+  },
+  {
+   "chave": "leis",
+   "nome": "Propostas de lei e regras",
+   "explica": "Projetos de lei, mudanças na Lei Orgânica, resoluções e sugestões de lei ao Prefeito (indicações legislativas)."
+  },
+  {
+   "chave": "orcamento",
+   "nome": "Mudanças em projetos e no orçamento",
+   "explica": "Emendas: propostas para mudar projetos que já estão em discussão ou o orçamento da cidade."
+  },
+  {
+   "chave": "homenagens",
+   "nome": "Homenagens, nomes e datas",
+   "explica": "Títulos, medalhas, prêmios, nomes de rua e praça, datas comemorativas e declarações de patrimônio cultural."
+  },
+  {
+   "chave": "mocoes",
+   "nome": "Moções",
+   "explica": "Manifestações da Câmara: parabéns, pesar, apoio ou repúdio. A Câmara não publica o texto delas na busca pública."
+  },
+  {
+   "chave": "pauta",
+   "nome": "Pedidos sobre a pauta das sessões",
+   "explica": "Pedidos para incluir um assunto na pauta ou votar com urgência."
+  },
+  {
+   "chave": "outros",
+   "nome": "Outros",
+   "explica": "Documentos que não se encaixam nos grupos acima."
+  }
+ ],
+ "vereadores": [
+  {
+   "slug": "adenilson-honorato",
+   "nome": "ADENILSON HONORATO",
+   "nome_completo": "ADENILSON HONORATO DA SILVA",
+   "partido": "PRD",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001995565/58777",
+   "sicam_id": 143,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/adenilson-honorato",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 13,
+   "propostas_por_ano": {
+    "2026": 13
+   },
+   "propostas_por_tipo": {
+    "Projeto de Lei": 9,
+    "Requerimento de Inclusão": 3,
+    "Indicação Legislativa": 1
+   },
+   "como_primeiro_autor": 13,
+   "perfil_oficial_mandato": {
+    "total": 13,
+    "leis_aprovadas": 3,
+    "por_tipo": {
+     "Projeto de Lei": 9,
+     "Requerimento de Inclusão": 3,
+     "Indicação Legislativa": 1
+    }
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "leis": {
+     "lista": 7,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 3,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "pauta": {
+     "lista": 3,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    }
+   }
+  },
+  {
+   "slug": "antonio-cesar",
+   "nome": "ANTONIO CESAR",
+   "nome_completo": "ANTONIO CESAR SANTOS SANTIAGO",
+   "partido": "PRD",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001995569/58777",
+   "sicam_id": 144,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/antonio-cesar",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 55,
+   "propostas_por_ano": {
+    "2026": 55
+   },
+   "propostas_por_tipo": {
+    "Indicação": 40,
+    "Indicação Legislativa": 8,
+    "Projeto de Lei": 5,
+    "Requerimento de Inclusão": 1,
+    "Projeto de Resolução": 1
+   },
+   "como_primeiro_autor": 55,
+   "perfil_oficial_mandato": {
+    "total": 64,
+    "leis_aprovadas": 1,
+    "por_tipo": {
+     "Indicação": 40,
+     "Moção": 9,
+     "Indicação Legislativa": 8,
+     "Projeto de Lei": 5,
+     "Projeto de Resolução": 1,
+     "Requerimento de Inclusão": 1
+    }
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 40,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "leis": {
+     "lista": 11,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 3,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 9,
+     "sem_lista_tipos": {
+      "Moção": 9
+     }
+    },
+    "pauta": {
+     "lista": 1,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    }
+   }
+  },
+  {
+   "slug": "carlos-alberto",
+   "nome": "CARLOS ALBERTO",
+   "nome_completo": "CARLOS ALBERTO DA SILVA",
+   "partido": "MDB",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190002076070/58777",
+   "sicam_id": 141,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/carlos-alberto",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 1236,
+   "propostas_por_ano": {
+    "2026": 225,
+    "2025": 1011
+   },
+   "propostas_por_tipo": {
+    "Indicação": 1140,
+    "Projeto de Lei": 39,
+    "Indicação Legislativa": 36,
+    "Requerimento de Inclusão": 9,
+    "Projeto de Resolução": 8,
+    "Encaminhamento de Medalha de Koeler": 2,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 1
+   },
+   "como_primeiro_autor": 1236,
+   "perfil_oficial_mandato": {
+    "total": 1302,
+    "leis_aprovadas": 19,
+    "por_tipo": {
+     "Indicação": 1140,
+     "Projeto de Lei": 39,
+     "Indicação Legislativa": 36,
+     "Moção": 26,
+     "Requerimento de Inclusão": 9,
+     "Projeto de Resolução": 8,
+     "Requerimento de Informação": 6,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 5,
+     "Encaminhamento de Destaque Empresarial": 4,
+     "Encaminhamento de Premiação de Educador Nota 10": 4,
+     "Encaminhamento do Prêmio Padre Quinha": 4,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 3,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+     "Encaminhamento de Medalha de Koeler": 2,
+     "Encaminhamento do Prêmio de Destaque Rural": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Prêmio Ivan Xavier": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 1,
+     "Encaminhamento do Prêmio Chico Mendes": 1
+    }
+   },
+   "registro_mandato_2025": {
+    "titular": false,
+    "observacao": "Assumiu a vaga do Parlamentar Fred Procópio que foi nomeado para o Cargo de Secretário de Governo.",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/24"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 1140,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 6,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 6
+     }
+    },
+    "leis": {
+     "lista": 58,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 29,
+     "sem_lista": 34,
+     "sem_lista_tipos": {
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 5,
+      "Encaminhamento de Destaque Empresarial": 4,
+      "Encaminhamento de Premiação de Educador Nota 10": 4,
+      "Encaminhamento do Prêmio Padre Quinha": 4,
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 3,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+      "Encaminhamento do Prêmio de Destaque Rural": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+      "Prêmio Ivan Xavier": 2,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+      "Encaminhamento do Prêmio Chico Mendes": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 26,
+     "sem_lista_tipos": {
+      "Moção": 26
+     }
+    },
+    "pauta": {
+     "lista": 9,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    }
+   }
+  },
+  {
+   "slug": "domingos-protetor",
+   "nome": "DOMINGOS PROTETOR",
+   "nome_completo": "DOMINGOS GALANTE NETO",
+   "partido": "PP",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001977429/58777",
+   "sicam_id": 123,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/domingos-protetor",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 13,
+   "propostas_por_ano": {
+    "2026": 13
+   },
+   "propostas_por_tipo": {
+    "Projeto de Lei": 7,
+    "Requerimento de Inclusão": 2,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 2,
+    "Requerimento de Urgência Especial": 1,
+    "Projeto de Resolução": 1
+   },
+   "como_primeiro_autor": 13,
+   "perfil_oficial_mandato": {
+    "total": 17,
+    "leis_aprovadas": 2,
+    "por_tipo": {
+     "Projeto de Lei": 7,
+     "Requerimento de Informação": 4,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 2,
+     "Requerimento de Inclusão": 2,
+     "Projeto de Resolução": 1,
+     "Requerimento de Urgência Especial": 1
+    }
+   },
+   "historico_2021_2024": {
+    "sapl_ids": [
+     1
+    ],
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/1",
+    "mandato": [
+     "2021-01-01",
+     "2024-12-31"
+    ],
+    "titular": true,
+    "sessoes_com_registro": 521,
+    "sessoes_fora_do_exercicio": 0,
+    "presente": 518,
+    "votos": {
+     "Sim": 3533,
+     "Não Votou": 91,
+     "Não": 267,
+     "Abstenção": 4
+    },
+    "votos_total": 3895
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 4,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 4
+     }
+    },
+    "leis": {
+     "lista": 5,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 5,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "pauta": {
+     "lista": 3,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    }
+   }
+  },
+  {
+   "slug": "dr-aloisio",
+   "nome": "DR. ALOISIO",
+   "nome_completo": "ALOISIO BARBOSA DA SILVA FILHO",
+   "partido": "PP",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001977430/58777",
+   "sicam_id": 136,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/dr-aloisio",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 446,
+   "propostas_por_ano": {
+    "2026": 121,
+    "2025": 325
+   },
+   "propostas_por_tipo": {
+    "Indicação": 337,
+    "Projeto de Lei": 33,
+    "Indicação Legislativa": 18,
+    "Requerimento de Inclusão": 16,
+    "Emenda à LOA - IMPOSITIVA": 15,
+    "Projeto de Resolução": 12,
+    "Encaminhamento de Medalha de Koeler": 4,
+    "Emenda Modificativa": 3,
+    "Encaminhamento de Título de Cidadania Petropolitana": 2,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+    "Encaminhamento de Título de Utilidade Pública": 1,
+    "Emenda Aditiva": 1,
+    "Requerimento de Urgência Especial": 1,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 1
+   },
+   "como_primeiro_autor": 446,
+   "perfil_oficial_mandato": {
+    "total": 519,
+    "leis_aprovadas": 26,
+    "por_tipo": {
+     "Indicação": 337,
+     "Projeto de Lei": 33,
+     "Moção": 29,
+     "Indicação Legislativa": 18,
+     "Requerimento de Inclusão": 16,
+     "Emenda à LOA - IMPOSITIVA": 15,
+     "Projeto de Resolução": 12,
+     "Requerimento de Informação": 9,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+     "Encaminhamento de Medalha de Koeler": 4,
+     "Encaminhamento de Premiação de Educador Nota 10": 4,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+     "Emenda Modificativa": 3,
+     "Encaminhamento de Destaque Empresarial": 3,
+     "Requerimento": 3,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 2,
+     "Encaminhamento de Título de Cidadania Petropolitana": 2,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento do Prêmio Padre Quinha": 2,
+     "Emenda Aditiva": 1,
+     "Encaminhamento de Título de Utilidade Pública": 1,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 1,
+     "Encaminhamento do Prêmio Chico Mendes": 1,
+     "Encaminhamento do Prêmio de Destaque Rural": 1,
+     "Encaminhamento do Prêmio de Instituição Amiga dos Animais": 1,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 1,
+     "Moção de Repúdio": 1,
+     "Requerimento de Urgência Especial": 1
+    }
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/20"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 337,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 9,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 9
+     }
+    },
+    "leis": {
+     "lista": 46,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 19,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 27,
+     "sem_lista": 31,
+     "sem_lista_tipos": {
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+      "Encaminhamento de Premiação de Educador Nota 10": 4,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+      "Encaminhamento de Destaque Empresarial": 3,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento do Prêmio Padre Quinha": 2,
+      "Encaminhamento do Prêmio Chico Mendes": 1,
+      "Encaminhamento do Prêmio de Destaque Rural": 1,
+      "Encaminhamento do Prêmio de Instituição Amiga dos Animais": 1,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 30,
+     "sem_lista_tipos": {
+      "Moção": 29,
+      "Moção de Repúdio": 1
+     }
+    },
+    "pauta": {
+     "lista": 17,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 3,
+     "sem_lista_tipos": {
+      "Requerimento": 3
+     }
+    }
+   }
+  },
+  {
+   "slug": "dudu",
+   "nome": "DUDU",
+   "nome_completo": "Luiz Eduardo F. Silva",
+   "partido": "UNIÃO",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190002029680/58777",
+   "sicam_id": 63,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/dudu",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 586,
+   "propostas_por_ano": {
+    "2026": 228,
+    "2025": 358
+   },
+   "propostas_por_tipo": {
+    "Indicação": 469,
+    "Projeto de Lei": 62,
+    "Emenda à LOA - IMPOSITIVA": 24,
+    "Requerimento de Inclusão": 17,
+    "Indicação Legislativa": 10,
+    "Projeto de Resolução": 2,
+    "Emenda Modificativa": 1,
+    "Emenda a Lei Orgânica Municipal": 1
+   },
+   "como_primeiro_autor": 586,
+   "perfil_oficial_mandato": {
+    "total": 604,
+    "leis_aprovadas": 16,
+    "por_tipo": {
+     "Indicação": 469,
+     "Projeto de Lei": 62,
+     "Emenda à LOA - IMPOSITIVA": 24,
+     "Requerimento de Inclusão": 17,
+     "Indicação Legislativa": 10,
+     "Moção": 7,
+     "Requerimento": 4,
+     "Encaminhamento de Destaque Empresarial": 3,
+     "Requerimento de Informação": 3,
+     "Projeto de Resolução": 2,
+     "Emenda a Lei Orgânica Municipal": 1,
+     "Emenda Modificativa": 1,
+     "Encaminhamento de Premiação de Educador Nota 10": 1
+    }
+   },
+   "historico_2021_2024": {
+    "sapl_ids": [
+     3
+    ],
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/3",
+    "mandato": [
+     "2021-01-01",
+     "2024-12-31"
+    ],
+    "titular": true,
+    "sessoes_com_registro": 521,
+    "sessoes_fora_do_exercicio": 0,
+    "presente": 414,
+    "votos": {
+     "Não Votou": 1608,
+     "Sim": 1492,
+     "Abstenção": 6,
+     "Não": 125
+    },
+    "votos_total": 3231
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/3"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 469,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 3,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 3
+     }
+    },
+    "leis": {
+     "lista": 55,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 25,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 20,
+     "sem_lista": 4,
+     "sem_lista_tipos": {
+      "Encaminhamento de Destaque Empresarial": 3,
+      "Encaminhamento de Premiação de Educador Nota 10": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 7,
+     "sem_lista_tipos": {
+      "Moção": 7
+     }
+    },
+    "pauta": {
+     "lista": 17,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 4,
+     "sem_lista_tipos": {
+      "Requerimento": 4
+     }
+    }
+   }
+  },
+  {
+   "slug": "fred-procopio",
+   "nome": "FRED PROCÓPIO",
+   "nome_completo": "Frederico Procópio Mendes",
+   "partido": "MDB",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190002076077/58777",
+   "sicam_id": 112,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/fred-procopio",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 435,
+   "propostas_por_ano": {
+    "2026": 358,
+    "2025": 77
+   },
+   "propostas_por_tipo": {
+    "Indicação": 353,
+    "Requerimento de Inclusão": 30,
+    "Projeto de Lei": 24,
+    "Emenda à LOA - IMPOSITIVA": 14,
+    "Encaminhamento de Título de Cidadania Petropolitana": 5,
+    "Indicação Legislativa": 4,
+    "Emenda Modificativa": 2,
+    "Emenda Aditiva": 2,
+    "Projeto de Resolução": 1
+   },
+   "como_primeiro_autor": 435,
+   "perfil_oficial_mandato": {
+    "total": 453,
+    "leis_aprovadas": 20,
+    "por_tipo": {
+     "Indicação": 353,
+     "Requerimento de Inclusão": 30,
+     "Projeto de Lei": 24,
+     "Emenda à LOA - IMPOSITIVA": 14,
+     "Requerimento": 8,
+     "Encaminhamento de Título de Cidadania Petropolitana": 5,
+     "Indicação Legislativa": 4,
+     "Emenda Aditiva": 2,
+     "Emenda Modificativa": 2,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 2,
+     "Encaminhamento de Destaque Empresarial": 2,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 2,
+     "Moção": 2,
+     "Encaminhamento de Premiação de Educador Nota 10": 1,
+     "Projeto de Resolução": 1,
+     "Requerimento de Informação": 1
+    }
+   },
+   "historico_2021_2024": {
+    "sapl_ids": [
+     5
+    ],
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/5",
+    "mandato": [
+     "2021-01-01",
+     "2024-12-31"
+    ],
+    "titular": true,
+    "sessoes_com_registro": 521,
+    "sessoes_fora_do_exercicio": 0,
+    "presente": 500,
+    "votos": {
+     "Sim": 2953,
+     "Não Votou": 571,
+     "Não": 260,
+     "Abstenção": 12
+    },
+    "votos_total": 3796
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "Assumiu o Cargo de Secretário de Governo.",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/5"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 353,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 1,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 1
+     }
+    },
+    "leis": {
+     "lista": 14,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 18,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 20,
+     "sem_lista": 7,
+     "sem_lista_tipos": {
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 2,
+      "Encaminhamento de Destaque Empresarial": 2,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 2,
+      "Encaminhamento de Premiação de Educador Nota 10": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 2,
+     "sem_lista_tipos": {
+      "Moção": 2
+     }
+    },
+    "pauta": {
+     "lista": 30,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 8,
+     "sem_lista_tipos": {
+      "Requerimento": 8
+     }
+    }
+   }
+  },
+  {
+   "slug": "gil-magno",
+   "nome": "GIL MAGNO",
+   "nome_completo": "Gil Magno Pereira de Siqueira",
+   "partido": "PSB",
+   "foto": "https://petropolis.sicam.app/areapublica/media/120.jpg",
+   "sicam_id": 64,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/gil-magno",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 977,
+   "propostas_por_ano": {
+    "2026": 232,
+    "2025": 745
+   },
+   "propostas_por_tipo": {
+    "Indicação": 694,
+    "Indicação Legislativa": 100,
+    "Projeto de Lei": 99,
+    "Emenda à LOA - IMPOSITIVA": 46,
+    "Requerimento de Inclusão": 13,
+    "Projeto de Resolução": 12,
+    "Encaminhamento de Medalha de Koeler": 4,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 4,
+    "Encaminhamento de Título de Cidadania Petropolitana": 2,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+    "Emenda Modificativa": 1
+   },
+   "como_primeiro_autor": 977,
+   "perfil_oficial_mandato": {
+    "total": 1019,
+    "leis_aprovadas": 59,
+    "por_tipo": {
+     "Indicação": 694,
+     "Indicação Legislativa": 100,
+     "Projeto de Lei": 99,
+     "Emenda à LOA - IMPOSITIVA": 46,
+     "Requerimento de Inclusão": 13,
+     "Projeto de Resolução": 12,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 4,
+     "Encaminhamento de Destaque Empresarial": 4,
+     "Encaminhamento de Medalha de Koeler": 4,
+     "Encaminhamento de Premiação de Educador Nota 10": 4,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 4,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+     "Encaminhamento do Prêmio Padre Quinha": 4,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 3,
+     "Moção": 3,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+     "Encaminhamento de Título de Cidadania Petropolitana": 2,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+     "Encaminhamento do Prêmio Chico Mendes": 2,
+     "Encaminhamento do Prêmio de Destaque Rural": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Emenda Modificativa": 1
+    }
+   },
+   "historico_2021_2024": {
+    "sapl_ids": [
+     6
+    ],
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/6",
+    "mandato": [
+     "2021-01-01",
+     "2024-12-31"
+    ],
+    "titular": true,
+    "sessoes_com_registro": 521,
+    "sessoes_fora_do_exercicio": 0,
+    "presente": 509,
+    "votos": {
+     "Sim": 3218,
+     "Não Votou": 439,
+     "Não": 152,
+     "Abstenção": 21
+    },
+    "votos_total": 3830
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/6"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 694,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "leis": {
+     "lista": 170,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 47,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 53,
+     "sem_lista": 39,
+     "sem_lista_tipos": {
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 4,
+      "Encaminhamento de Destaque Empresarial": 4,
+      "Encaminhamento de Premiação de Educador Nota 10": 4,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+      "Encaminhamento do Prêmio Padre Quinha": 4,
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 3,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+      "Encaminhamento do Prêmio Chico Mendes": 2,
+      "Encaminhamento do Prêmio de Destaque Rural": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 3,
+     "sem_lista_tipos": {
+      "Moção": 3
+     }
+    },
+    "pauta": {
+     "lista": 13,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    }
+   }
+  },
+  {
+   "slug": "gilda-beatriz",
+   "nome": "GILDA BEATRIZ",
+   "nome_completo": "Gilda Beatriz Dória Mendes da Silva",
+   "partido": "PP",
+   "foto": "https://petropolis.sicam.app/areapublica/media/parlamentar_2_20260521_175535.jpeg",
+   "sicam_id": 2,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/gilda-beatriz",
+   "email_gabinete": "",
+   "telefone_gabinete": "22 2291-9215",
+   "propostas_total": 1234,
+   "propostas_por_ano": {
+    "2026": 452,
+    "2025": 782
+   },
+   "propostas_por_tipo": {
+    "Indicação": 947,
+    "Projeto de Lei": 115,
+    "Indicação Legislativa": 77,
+    "Emenda à LOA - IMPOSITIVA": 28,
+    "Requerimento de Inclusão": 24,
+    "Emenda Modificativa": 14,
+    "Emenda Aditiva": 11,
+    "Projeto de Resolução": 9,
+    "Encaminhamento de Título de Cidadania Petropolitana": 3,
+    "Projeto de Lei Substitutivo": 3,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 2,
+    "Emenda Supressiva": 1
+   },
+   "como_primeiro_autor": 1234,
+   "perfil_oficial_mandato": {
+    "total": 1293,
+    "leis_aprovadas": 49,
+    "por_tipo": {
+     "Indicação": 947,
+     "Projeto de Lei": 115,
+     "Indicação Legislativa": 77,
+     "Emenda à LOA - IMPOSITIVA": 28,
+     "Requerimento de Informação": 26,
+     "Requerimento de Inclusão": 24,
+     "Emenda Modificativa": 14,
+     "Emenda Aditiva": 11,
+     "Projeto de Resolução": 9,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 7,
+     "Requerimento": 6,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+     "Encaminhamento de Título de Cidadania Petropolitana": 3,
+     "Projeto de Lei Substitutivo": 3,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+     "Encaminhamento de Destaque Empresarial": 2,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 2,
+     "Encaminhamento do Prêmio de Destaque Rural": 2,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento do Prêmio Padre Quinha": 2,
+     "Emenda Supressiva": 1,
+     "Encaminhamento de Premiação de Educador Nota 10": 1,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 1,
+     "Projeto de Decreto Legislativo": 1
+    }
+   },
+   "historico_2021_2024": {
+    "sapl_ids": [
+     7
+    ],
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/7",
+    "mandato": [
+     "2021-01-01",
+     "2024-12-31"
+    ],
+    "titular": true,
+    "sessoes_com_registro": 521,
+    "sessoes_fora_do_exercicio": 0,
+    "presente": 508,
+    "votos": {
+     "Sim": 2956,
+     "Não Votou": 568,
+     "Abstenção": 10,
+     "Não": 260
+    },
+    "votos_total": 3794
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/7"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 947,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 26,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 26
+     }
+    },
+    "leis": {
+     "lista": 193,
+     "sem_lista": 1,
+     "sem_lista_tipos": {
+      "Projeto de Decreto Legislativo": 1
+     }
+    },
+    "orcamento": {
+     "lista": 54,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 16,
+     "sem_lista": 26,
+     "sem_lista_tipos": {
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 7,
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+      "Encaminhamento de Destaque Empresarial": 2,
+      "Encaminhamento do Prêmio de Destaque Rural": 2,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento do Prêmio Padre Quinha": 2,
+      "Encaminhamento de Premiação de Educador Nota 10": 1,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "pauta": {
+     "lista": 24,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 6,
+     "sem_lista_tipos": {
+      "Requerimento": 6
+     }
+    }
+   }
+  },
+  {
+   "slug": "henrique-laranja",
+   "nome": "HENRIQUE LARANJA",
+   "nome_completo": "CARLOS HENRIQUE LARANJA",
+   "partido": "PP",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001977422/58777",
+   "sicam_id": 142,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/henrique-laranja",
+   "email_gabinete": "",
+   "telefone_gabinete": "2422919200",
+   "propostas_total": 96,
+   "propostas_por_ano": {
+    "2025": 96
+   },
+   "propostas_por_tipo": {
+    "Indicação": 70,
+    "Projeto de Lei": 22,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 2,
+    "Emenda Modificativa": 1,
+    "Indicação Legislativa": 1
+   },
+   "como_primeiro_autor": 96,
+   "perfil_oficial_mandato": {
+    "total": 99,
+    "leis_aprovadas": 0,
+    "por_tipo": {
+     "Indicação": 70,
+     "Projeto de Lei": 22,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 2,
+     "Requerimento de Informação": 2,
+     "Emenda Modificativa": 1,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 1,
+     "Indicação Legislativa": 1
+    }
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 70,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 2,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 2
+     }
+    },
+    "leis": {
+     "lista": 19,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 1,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 6,
+     "sem_lista": 1,
+     "sem_lista_tipos": {
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "pauta": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    }
+   }
+  },
+  {
+   "slug": "julia-casamasso",
+   "nome": "JÚLIA CASAMASSO",
+   "nome_completo": "JÚLIA CASAMASSO MATTOSO",
+   "partido": "PSOL",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190002209933/58777",
+   "sicam_id": 135,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/julia-casamasso",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 369,
+   "propostas_por_ano": {
+    "2026": 156,
+    "2025": 213
+   },
+   "propostas_por_tipo": {
+    "Indicação": 82,
+    "Emenda Modificativa": 59,
+    "Projeto de Lei": 56,
+    "Emenda à LOA - IMPOSITIVA": 48,
+    "Emenda Aditiva": 44,
+    "Requerimento de Inclusão": 27,
+    "Emenda à LOA": 15,
+    "Indicação Legislativa": 15,
+    "Emenda Supressiva": 11,
+    "Projeto de Resolução": 5,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 4,
+    "Emenda a Lei Orgânica Municipal": 2,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1
+   },
+   "como_primeiro_autor": 369,
+   "perfil_oficial_mandato": {
+    "total": 610,
+    "leis_aprovadas": 22,
+    "por_tipo": {
+     "Requerimento de Informação": 172,
+     "Indicação": 82,
+     "Emenda Modificativa": 59,
+     "Projeto de Lei": 56,
+     "Emenda à LOA - IMPOSITIVA": 48,
+     "Emenda Aditiva": 44,
+     "Moção": 33,
+     "Requerimento de Inclusão": 27,
+     "Emenda à LOA": 15,
+     "Indicação Legislativa": 15,
+     "Emenda Supressiva": 11,
+     "Requerimento": 9,
+     "MOÇÃO DE APOIO": 6,
+     "Projeto de Resolução": 5,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 4,
+     "Encaminhamento de Destaque Empresarial": 3,
+     "Encaminhamento de Premiação de Educador Nota 10": 3,
+     "Emenda a Lei Orgânica Municipal": 2,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 1,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1,
+     "Encaminhamento do Prêmio Chico Mendes": 1,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 1,
+     "Projeto de Decreto Legislativo": 1
+    }
+   },
+   "historico_2021_2024": {
+    "sapl_ids": [
+     18
+    ],
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/18",
+    "mandato": [
+     "2023-02-02",
+     "2024-12-31"
+    ],
+    "titular": false,
+    "sessoes_com_registro": 244,
+    "sessoes_fora_do_exercicio": 0,
+    "presente": 237,
+    "votos": {
+     "Sim": 1209,
+     "Abstenção": 16,
+     "Não Votou": 301,
+     "Não": 153
+    },
+    "votos_total": 1679
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/18"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 82,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 172,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 172
+     }
+    },
+    "leis": {
+     "lista": 70,
+     "sem_lista": 1,
+     "sem_lista_tipos": {
+      "Projeto de Decreto Legislativo": 1
+     }
+    },
+    "orcamento": {
+     "lista": 177,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 13,
+     "sem_lista": 20,
+     "sem_lista_tipos": {
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+      "Encaminhamento de Destaque Empresarial": 3,
+      "Encaminhamento de Premiação de Educador Nota 10": 3,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 1,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+      "Encaminhamento do Prêmio Chico Mendes": 1,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 39,
+     "sem_lista_tipos": {
+      "Moção": 33,
+      "MOÇÃO DE APOIO": 6
+     }
+    },
+    "pauta": {
+     "lista": 27,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 9,
+     "sem_lista_tipos": {
+      "Requerimento": 9
+     }
+    }
+   }
+  },
+  {
+   "slug": "junior-coruja",
+   "nome": "JÚNIOR CORUJA",
+   "nome_completo": "CARLOS DA COSTA MACHADO",
+   "partido": "PSD",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001911623/58777",
+   "sicam_id": 129,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/junior-coruja",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 2527,
+   "propostas_por_ano": {
+    "2026": 833,
+    "2025": 1694
+   },
+   "propostas_por_tipo": {
+    "Indicação": 2372,
+    "Projeto de Lei": 66,
+    "Requerimento de Inclusão": 40,
+    "Emenda à LOA - IMPOSITIVA": 23,
+    "Indicação Legislativa": 10,
+    "Emenda Aditiva": 7,
+    "Projeto de Resolução": 5,
+    "Emenda Modificativa": 3,
+    "Emenda Supressiva": 1
+   },
+   "como_primeiro_autor": 2527,
+   "perfil_oficial_mandato": {
+    "total": 2577,
+    "leis_aprovadas": 54,
+    "por_tipo": {
+     "Indicação": 2372,
+     "Projeto de Lei": 66,
+     "Requerimento de Inclusão": 40,
+     "Emenda à LOA - IMPOSITIVA": 23,
+     "Moção": 18,
+     "Requerimento de Informação": 14,
+     "Indicação Legislativa": 10,
+     "Emenda Aditiva": 7,
+     "Projeto de Resolução": 5,
+     "Emenda Modificativa": 3,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 3,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+     "Encaminhamento de Destaque Empresarial": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Emenda Supressiva": 1,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 1,
+     "Encaminhamento de Premiação de Educador Nota 10": 1,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+     "Encaminhamento do Prêmio Chico Mendes": 1,
+     "Encaminhamento do Prêmio de Instituição Amiga dos Animais": 1,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 1,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 1,
+     "Moção de Repúdio": 1,
+     "Requerimento": 1
+    }
+   },
+   "historico_2021_2024": {
+    "sapl_ids": [
+     8,
+     19
+    ],
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/8",
+    "mandato": [
+     "2021-01-01",
+     "2024-12-31"
+    ],
+    "titular": true,
+    "sessoes_com_registro": 521,
+    "sessoes_fora_do_exercicio": 0,
+    "presente": 459,
+    "votos": {
+     "Sim": 2714,
+     "Não Votou": 587,
+     "Não": 186,
+     "Abstenção": 14
+    },
+    "votos_total": 3501
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/8"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 2372,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 14,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 14
+     }
+    },
+    "leis": {
+     "lista": 64,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 34,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 17,
+     "sem_lista": 16,
+     "sem_lista_tipos": {
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 3,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+      "Encaminhamento de Destaque Empresarial": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 1,
+      "Encaminhamento de Premiação de Educador Nota 10": 1,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+      "Encaminhamento do Prêmio Chico Mendes": 1,
+      "Encaminhamento do Prêmio de Instituição Amiga dos Animais": 1,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 1,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 19,
+     "sem_lista_tipos": {
+      "Moção": 18,
+      "Moção de Repúdio": 1
+     }
+    },
+    "pauta": {
+     "lista": 40,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 1,
+     "sem_lista_tipos": {
+      "Requerimento": 1
+     }
+    }
+   }
+  },
+  {
+   "slug": "junior-paixao",
+   "nome": "JUNIOR PAIXÃO",
+   "nome_completo": "ADILSON DE MEDEIROS PAIXÃO JUNIOR",
+   "partido": "PSDB",
+   "foto": "https://petropolis.sicam.app/areapublica/media/parlamentar_130_20260522_134828.jpeg",
+   "sicam_id": 130,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/junior-paixao",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 2092,
+   "propostas_por_ano": {
+    "2026": 911,
+    "2025": 1181
+   },
+   "propostas_por_tipo": {
+    "Indicação": 1832,
+    "Indicação Legislativa": 120,
+    "Projeto de Lei": 92,
+    "Requerimento de Inclusão": 17,
+    "Emenda à LOA - IMPOSITIVA": 13,
+    "Projeto de Resolução": 8,
+    "Encaminhamento de Título de Cidadania Petropolitana": 2,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 2,
+    "Encaminhamento de Medalha de Koeler": 2,
+    "Emenda a Lei Orgânica Municipal": 1,
+    "Emenda Aditiva": 1
+   },
+   "como_primeiro_autor": 2092,
+   "perfil_oficial_mandato": {
+    "total": 2226,
+    "leis_aprovadas": 52,
+    "por_tipo": {
+     "Indicação": 1832,
+     "Indicação Legislativa": 120,
+     "Moção": 99,
+     "Projeto de Lei": 92,
+     "Requerimento de Inclusão": 17,
+     "Emenda à LOA - IMPOSITIVA": 13,
+     "Projeto de Resolução": 8,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+     "Encaminhamento de Destaque Empresarial": 4,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+     "Encaminhamento de Premiação de Educador Nota 10": 3,
+     "Encaminhamento de Medalha de Koeler": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 2,
+     "Encaminhamento de Título de Cidadania Petropolitana": 2,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 2,
+     "Encaminhamento do Prêmio Chico Mendes": 2,
+     "Encaminhamento do Prêmio de Destaque Rural": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento do Prêmio Padre Quinha": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Moção de Repúdio": 2,
+     "Emenda a Lei Orgânica Municipal": 1,
+     "Emenda Aditiva": 1,
+     "MOÇÃO DE APOIO": 1
+    }
+   },
+   "historico_2021_2024": {
+    "sapl_ids": [
+     9
+    ],
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/9",
+    "mandato": [
+     "2021-01-01",
+     "2024-12-31"
+    ],
+    "titular": true,
+    "sessoes_com_registro": 521,
+    "sessoes_fora_do_exercicio": 0,
+    "presente": 495,
+    "votos": {
+     "Sim": 2944,
+     "Não Votou": 628,
+     "Não": 191,
+     "Abstenção": 1
+    },
+    "votos_total": 3764
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/9"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 1832,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "leis": {
+     "lista": 195,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 14,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 34,
+     "sem_lista": 32,
+     "sem_lista_tipos": {
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+      "Encaminhamento de Destaque Empresarial": 4,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+      "Encaminhamento de Premiação de Educador Nota 10": 3,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 2,
+      "Encaminhamento do Prêmio Chico Mendes": 2,
+      "Encaminhamento do Prêmio de Destaque Rural": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento do Prêmio Padre Quinha": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 102,
+     "sem_lista_tipos": {
+      "Moção": 99,
+      "Moção de Repúdio": 2,
+      "MOÇÃO DE APOIO": 1
+     }
+    },
+    "pauta": {
+     "lista": 17,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    }
+   }
+  },
+  {
+   "slug": "leo-franca",
+   "nome": "LÉO FRANÇA",
+   "nome_completo": "LEONARDO FRANÇA SOUZA",
+   "partido": "PSB",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190002263791/58777",
+   "sicam_id": 134,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/leo-franca",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 540,
+   "propostas_por_ano": {
+    "2026": 250,
+    "2025": 290
+   },
+   "propostas_por_tipo": {
+    "Indicação": 331,
+    "Emenda Aditiva": 45,
+    "Emenda à LOA - IMPOSITIVA": 43,
+    "Requerimento de Inclusão": 41,
+    "Projeto de Lei": 29,
+    "Emenda Modificativa": 18,
+    "Indicação Legislativa": 10,
+    "Projeto de Resolução": 7,
+    "Encaminhamento de Medalha de Koeler": 5,
+    "Encaminhamento de Título de Cidadania Petropolitana": 3,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 3,
+    "Emenda a Lei Orgânica Municipal": 2,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+    "Emenda Supressiva": 1
+   },
+   "como_primeiro_autor": 540,
+   "perfil_oficial_mandato": {
+    "total": 658,
+    "leis_aprovadas": 11,
+    "por_tipo": {
+     "Indicação": 331,
+     "Requerimento de Informação": 69,
+     "Emenda Aditiva": 45,
+     "Emenda à LOA - IMPOSITIVA": 43,
+     "Requerimento de Inclusão": 41,
+     "Projeto de Lei": 29,
+     "Emenda Modificativa": 18,
+     "Requerimento": 15,
+     "Indicação Legislativa": 10,
+     "Moção": 8,
+     "Projeto de Resolução": 7,
+     "Encaminhamento de Medalha de Koeler": 5,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+     "Encaminhamento de Título de Cidadania Petropolitana": 3,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 3,
+     "Emenda a Lei Orgânica Municipal": 2,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+     "Encaminhamento de Premiação de Educador Nota 10": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento do Prêmio Padre Quinha": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Emenda Supressiva": 1,
+     "Encaminhamento de Destaque Empresarial": 1,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 1,
+     "Encaminhamento do Prêmio de Destaque Rural": 1,
+     "Moção de Repúdio": 1,
+     "Prêmio Ivan Xavier": 1
+    }
+   },
+   "historico_2021_2024": {
+    "sapl_ids": [
+     17,
+     21
+    ],
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/17",
+    "mandato": [
+     "2022-08-31",
+     "2024-12-31"
+    ],
+    "titular": false,
+    "sessoes_com_registro": 171,
+    "sessoes_fora_do_exercicio": 131,
+    "presente": 132,
+    "votos": {
+     "Não": 60,
+     "Não Votou": 255,
+     "Sim": 605,
+     "Abstenção": 1
+    },
+    "votos_total": 921
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/21"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 331,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 69,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 69
+     }
+    },
+    "leis": {
+     "lista": 41,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 107,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 20,
+     "sem_lista": 25,
+     "sem_lista_tipos": {
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+      "Encaminhamento de Premiação de Educador Nota 10": 2,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento do Prêmio Padre Quinha": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+      "Encaminhamento de Destaque Empresarial": 1,
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 1,
+      "Encaminhamento do Prêmio de Destaque Rural": 1,
+      "Prêmio Ivan Xavier": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 9,
+     "sem_lista_tipos": {
+      "Moção": 8,
+      "Moção de Repúdio": 1
+     }
+    },
+    "pauta": {
+     "lista": 41,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 15,
+     "sem_lista_tipos": {
+      "Requerimento": 15
+     }
+    }
+   }
+  },
+  {
+   "slug": "marquinhos-almeida",
+   "nome": "MARQUINHOS ALMEIDA",
+   "nome_completo": "ANTONIO MARCOS DE ALMEIDA CARMO",
+   "partido": "PP",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001977428/58777",
+   "sicam_id": 137,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/marquinhos-almeida",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 1776,
+   "propostas_por_ano": {
+    "2026": 686,
+    "2025": 1090
+   },
+   "propostas_por_tipo": {
+    "Indicação": 1559,
+    "Projeto de Lei": 107,
+    "Indicação Legislativa": 24,
+    "Requerimento de Inclusão": 20,
+    "Emenda à LOA - IMPOSITIVA": 19,
+    "Emenda Aditiva": 17,
+    "Projeto de Resolução": 9,
+    "Emenda Modificativa": 6,
+    "Encaminhamento de Medalha de Koeler": 4,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 3,
+    "Projeto de Lei Substitutivo": 3,
+    "Encaminhamento de Título de Cidadania Petropolitana": 2,
+    "Emenda a Lei Orgânica Municipal": 2,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1
+   },
+   "como_primeiro_autor": 1776,
+   "perfil_oficial_mandato": {
+    "total": 1901,
+    "leis_aprovadas": 31,
+    "por_tipo": {
+     "Indicação": 1559,
+     "Projeto de Lei": 107,
+     "Moção": 65,
+     "Indicação Legislativa": 24,
+     "Requerimento de Informação": 22,
+     "Requerimento de Inclusão": 20,
+     "Emenda à LOA - IMPOSITIVA": 19,
+     "Emenda Aditiva": 17,
+     "Projeto de Resolução": 9,
+     "Emenda Modificativa": 6,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+     "Encaminhamento de Destaque Empresarial": 4,
+     "Encaminhamento de Medalha de Koeler": 4,
+     "Encaminhamento de Premiação de Educador Nota 10": 4,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+     "Encaminhamento do Prêmio Padre Quinha": 4,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 3,
+     "Projeto de Lei Substitutivo": 3,
+     "Emenda a Lei Orgânica Municipal": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 2,
+     "Encaminhamento de Título de Cidadania Petropolitana": 2,
+     "Encaminhamento do Prêmio Chico Mendes": 2,
+     "Encaminhamento do Prêmio de Destaque Rural": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Prêmio Ivan Xavier": 2,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 1,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1
+    }
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/25"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 1559,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 22,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 22
+     }
+    },
+    "leis": {
+     "lista": 113,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 42,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 42,
+     "sem_lista": 38,
+     "sem_lista_tipos": {
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+      "Encaminhamento de Destaque Empresarial": 4,
+      "Encaminhamento de Premiação de Educador Nota 10": 4,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+      "Encaminhamento do Prêmio Padre Quinha": 4,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 2,
+      "Encaminhamento do Prêmio Chico Mendes": 2,
+      "Encaminhamento do Prêmio de Destaque Rural": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+      "Prêmio Ivan Xavier": 2,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 65,
+     "sem_lista_tipos": {
+      "Moção": 65
+     }
+    },
+    "pauta": {
+     "lista": 20,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    }
+   }
+  },
+  {
+   "slug": "octavio-sampaio",
+   "nome": "OCTAVIO SAMPAIO",
+   "nome_completo": "OCTAVIO SAMPAIO DA COSTA DE PAULA",
+   "partido": "PL",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190002027710/58777",
+   "sicam_id": 131,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/octavio-sampaio",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 100,
+   "propostas_por_ano": {
+    "2026": 40,
+    "2025": 60
+   },
+   "propostas_por_tipo": {
+    "Indicação": 30,
+    "Projeto de Lei": 26,
+    "Requerimento de Inclusão": 11,
+    "Emenda à LOA - IMPOSITIVA": 8,
+    "Projeto de Resolução": 8,
+    "Encaminhamento de Medalha de Koeler": 4,
+    "Indicação Legislativa": 4,
+    "Projeto de Lei Substitutivo": 3,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+    "Emenda Modificativa": 2,
+    "Encaminhamento de Título de Cidadania Petropolitana": 1,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 1
+   },
+   "como_primeiro_autor": 100,
+   "perfil_oficial_mandato": {
+    "total": 154,
+    "leis_aprovadas": 20,
+    "por_tipo": {
+     "Indicação": 30,
+     "Projeto de Lei": 26,
+     "Requerimento de Informação": 14,
+     "Requerimento de Inclusão": 11,
+     "Emenda à LOA - IMPOSITIVA": 8,
+     "Projeto de Resolução": 8,
+     "Requerimento": 6,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 5,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 4,
+     "Encaminhamento de Destaque Empresarial": 4,
+     "Encaminhamento de Medalha de Koeler": 4,
+     "Encaminhamento de Premiação de Educador Nota 10": 4,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+     "Indicação Legislativa": 4,
+     "Encaminhamento do Prêmio Padre Quinha": 3,
+     "Projeto de Lei Substitutivo": 3,
+     "Emenda Modificativa": 2,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 1,
+     "Encaminhamento de Título de Cidadania Petropolitana": 1,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 1,
+     "Moção": 1,
+     "Moção de Repúdio": 1
+    }
+   },
+   "historico_2021_2024": {
+    "sapl_ids": [
+     13
+    ],
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/13",
+    "mandato": [
+     "2021-01-01",
+     "2024-12-31"
+    ],
+    "titular": true,
+    "sessoes_com_registro": 521,
+    "sessoes_fora_do_exercicio": 0,
+    "presente": 502,
+    "votos": {
+     "Sim": 2071,
+     "Não Votou": 1460,
+     "Não": 241,
+     "Abstenção": 3
+    },
+    "votos_total": 3775
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/13"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 30,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 14,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 14
+     }
+    },
+    "leis": {
+     "lista": 31,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 10,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 18,
+     "sem_lista": 32,
+     "sem_lista_tipos": {
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 5,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 4,
+      "Encaminhamento de Destaque Empresarial": 4,
+      "Encaminhamento de Premiação de Educador Nota 10": 4,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+      "Encaminhamento do Prêmio Padre Quinha": 3,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 2,
+     "sem_lista_tipos": {
+      "Moção": 1,
+      "Moção de Repúdio": 1
+     }
+    },
+    "pauta": {
+     "lista": 11,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 6,
+     "sem_lista_tipos": {
+      "Requerimento": 6
+     }
+    }
+   }
+  },
+  {
+   "slug": "professora-livia",
+   "nome": "PROFESSORA LÍVIA",
+   "nome_completo": "LÍVIA DE LIMA MIRANDA",
+   "partido": "PCdoB",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190002074365/58777",
+   "sicam_id": 138,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/professora-livia",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 397,
+   "propostas_por_ano": {
+    "2026": 120,
+    "2025": 277
+   },
+   "propostas_por_tipo": {
+    "Indicação": 162,
+    "Projeto de Lei": 103,
+    "Emenda Modificativa": 29,
+    "Requerimento de Inclusão": 27,
+    "Indicação Legislativa": 17,
+    "Emenda à LOA - IMPOSITIVA": 16,
+    "Emenda Aditiva": 10,
+    "Emenda à LOA": 9,
+    "Projeto de Resolução": 9,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 4,
+    "Encaminhamento de Título de Cidadania Petropolitana": 3,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+    "Encaminhamento de Medalha de Koeler": 2,
+    "Encaminhamento de Título de Utilidade Pública": 1,
+    "Projeto de Lei Substitutivo": 1,
+    "Diversos": 1,
+    "Emenda Supressiva": 1
+   },
+   "como_primeiro_autor": 397,
+   "perfil_oficial_mandato": {
+    "total": 584,
+    "leis_aprovadas": 27,
+    "por_tipo": {
+     "Indicação": 162,
+     "Requerimento de Informação": 122,
+     "Projeto de Lei": 103,
+     "Emenda Modificativa": 29,
+     "Requerimento de Inclusão": 27,
+     "Indicação Legislativa": 17,
+     "Emenda à LOA - IMPOSITIVA": 16,
+     "Moção": 13,
+     "Emenda Aditiva": 10,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 10,
+     "Emenda à LOA": 9,
+     "Projeto de Resolução": 9,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 5,
+     "Requerimento": 5,
+     "Encaminhamento de Premiação de Educador Nota 10": 4,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 4,
+     "Encaminhamento do Prêmio Padre Quinha": 4,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+     "Encaminhamento de Título de Cidadania Petropolitana": 3,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+     "Encaminhamento de Medalha de Koeler": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+     "Encaminhamento do Prêmio Chico Mendes": 2,
+     "Encaminhamento do Prêmio de Destaque Rural": 2,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "MOÇÃO DE APOIO": 2,
+     "Moção de Repúdio": 2,
+     "Prêmio Ivan Xavier": 2,
+     "Diversos": 1,
+     "Emenda Supressiva": 1,
+     "Encaminhamento de Destaque Empresarial": 1,
+     "Encaminhamento de Título de Utilidade Pública": 1,
+     "Projeto de Lei Substitutivo": 1
+    }
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/22"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 162,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 122,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 122
+     }
+    },
+    "leis": {
+     "lista": 109,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 65,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 33,
+     "sem_lista": 43,
+     "sem_lista_tipos": {
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 10,
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 5,
+      "Encaminhamento de Premiação de Educador Nota 10": 4,
+      "Encaminhamento do Prêmio Padre Quinha": 4,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+      "Encaminhamento do Prêmio Chico Mendes": 2,
+      "Encaminhamento do Prêmio de Destaque Rural": 2,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+      "Prêmio Ivan Xavier": 2,
+      "Encaminhamento de Destaque Empresarial": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 17,
+     "sem_lista_tipos": {
+      "Moção": 13,
+      "MOÇÃO DE APOIO": 2,
+      "Moção de Repúdio": 2
+     }
+    },
+    "pauta": {
+     "lista": 27,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 1,
+     "sem_lista": 5,
+     "sem_lista_tipos": {
+      "Requerimento": 5
+     }
+    }
+   }
+  },
+  {
+   "slug": "thiago-damaceno",
+   "nome": "Thiago Damaceno",
+   "nome_completo": "Thiago Damaceno",
+   "partido": "PSDB",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001956411/58777",
+   "sicam_id": 74,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/thiago-damaceno",
+   "email_gabinete": "",
+   "telefone_gabinete": "24 2291-9259",
+   "propostas_total": 835,
+   "propostas_por_ano": {
+    "2026": 421,
+    "2025": 414
+   },
+   "propostas_por_tipo": {
+    "Indicação": 668,
+    "Projeto de Lei": 51,
+    "Emenda à LOA - IMPOSITIVA": 32,
+    "Projeto de Resolução": 20,
+    "Emenda Modificativa": 16,
+    "Requerimento de Inclusão": 14,
+    "Indicação Legislativa": 12,
+    "Encaminhamento de Medalha de Koeler": 8,
+    "Emenda Aditiva": 7,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 3,
+    "Encaminhamento de Título de Cidadania Petropolitana": 2,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1,
+    "Emenda Coletiva à Lei Orgânica Municipal": 1
+   },
+   "como_primeiro_autor": 835,
+   "perfil_oficial_mandato": {
+    "total": 918,
+    "leis_aprovadas": 32,
+    "por_tipo": {
+     "Indicação": 668,
+     "Projeto de Lei": 51,
+     "Emenda à LOA - IMPOSITIVA": 32,
+     "Moção": 24,
+     "Projeto de Resolução": 20,
+     "Emenda Modificativa": 16,
+     "Requerimento de Informação": 16,
+     "Requerimento de Inclusão": 14,
+     "Indicação Legislativa": 12,
+     "Encaminhamento de Medalha de Koeler": 8,
+     "Emenda Aditiva": 7,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 5,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+     "Encaminhamento de Destaque Empresarial": 4,
+     "Encaminhamento de Premiação de Educador Nota 10": 4,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+     "Encaminhamento do Prêmio Padre Quinha": 4,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 3,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+     "Encaminhamento de Título de Cidadania Petropolitana": 2,
+     "Encaminhamento do Prêmio Chico Mendes": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Requerimento": 2,
+     "Emenda Coletiva à Lei Orgânica Municipal": 1,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1,
+     "Encaminhamento do Prêmio de Instituição Amiga dos Animais": 1,
+     "MOÇÃO DE APOIO": 1,
+     "Moção de Repúdio": 1
+    }
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/23"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 668,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 16,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 16
+     }
+    },
+    "leis": {
+     "lista": 60,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 55,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 38,
+     "sem_lista": 39,
+     "sem_lista_tipos": {
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 5,
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+      "Encaminhamento de Destaque Empresarial": 4,
+      "Encaminhamento de Premiação de Educador Nota 10": 4,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+      "Encaminhamento do Prêmio Padre Quinha": 4,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+      "Encaminhamento do Prêmio Chico Mendes": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+      "Encaminhamento do Prêmio de Instituição Amiga dos Animais": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 26,
+     "sem_lista_tipos": {
+      "Moção": 24,
+      "MOÇÃO DE APOIO": 1,
+      "Moção de Repúdio": 1
+     }
+    },
+    "pauta": {
+     "lista": 14,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 2,
+     "sem_lista_tipos": {
+      "Requerimento": 2
+     }
+    }
+   }
+  },
+  {
+   "slug": "tiago-leite",
+   "nome": "TIAGO LEITE",
+   "nome_completo": "TIAGO LEITE PAIXÃO",
+   "partido": "PSD",
+   "foto": "https://petropolis.sicam.app/areapublica/media/parlamentar_139_20260610_172951.jpg",
+   "sicam_id": 139,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/tiago-leite",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 310,
+   "propostas_por_ano": {
+    "2026": 87,
+    "2025": 223
+   },
+   "propostas_por_tipo": {
+    "Indicação": 218,
+    "Projeto de Lei": 38,
+    "Requerimento de Inclusão": 31,
+    "Emenda à LOA - IMPOSITIVA": 9,
+    "Projeto de Resolução": 3,
+    "Emenda Modificativa": 2,
+    "Subemenda": 2,
+    "Encaminhamento de Medalha de Koeler": 2,
+    "Emenda Aditiva": 1,
+    "Emenda à LOA": 1,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1,
+    "Indicação Legislativa": 1,
+    "Requerimento de Urgência Especial": 1
+   },
+   "como_primeiro_autor": 307,
+   "perfil_oficial_mandato": {
+    "total": 374,
+    "leis_aprovadas": 24,
+    "por_tipo": {
+     "Indicação": 218,
+     "Moção": 39,
+     "Projeto de Lei": 38,
+     "Requerimento de Inclusão": 31,
+     "Emenda à LOA - IMPOSITIVA": 9,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+     "Projeto de Resolução": 3,
+     "Emenda Modificativa": 2,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+     "Encaminhamento de Destaque Empresarial": 2,
+     "Encaminhamento de Medalha de Koeler": 2,
+     "Encaminhamento de Premiação de Educador Nota 10": 2,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento do Prêmio Padre Quinha": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Requerimento": 2,
+     "Subemenda": 2,
+     "Emenda à LOA": 1,
+     "Emenda Aditiva": 1,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 1,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1,
+     "Encaminhamento do Prêmio de Instituição Amiga dos Animais": 1,
+     "Indicação Legislativa": 1,
+     "Prêmio Ivan Xavier": 1,
+     "Requerimento de Informação": 1,
+     "Requerimento de Urgência Especial": 1
+    }
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/26"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 218,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 1,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 1
+     }
+    },
+    "leis": {
+     "lista": 34,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 15,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 11,
+     "sem_lista": 22,
+     "sem_lista_tipos": {
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 2,
+      "Encaminhamento de Destaque Empresarial": 2,
+      "Encaminhamento de Premiação de Educador Nota 10": 2,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento do Prêmio Padre Quinha": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 1,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 1,
+      "Encaminhamento do Prêmio de Instituição Amiga dos Animais": 1,
+      "Prêmio Ivan Xavier": 1
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 39,
+     "sem_lista_tipos": {
+      "Moção": 39
+     }
+    },
+    "pauta": {
+     "lista": 32,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 2,
+     "sem_lista_tipos": {
+      "Requerimento": 2
+     }
+    }
+   }
+  },
+  {
+   "slug": "wesley-barreto",
+   "nome": "WESLEY BARRETO",
+   "nome_completo": "WESLEY BARRETO GOMES DA COSTA",
+   "partido": "PRD",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001995564/58777",
+   "sicam_id": 140,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/wesley-barreto",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 596,
+   "propostas_por_ano": {
+    "2026": 60,
+    "2025": 536
+   },
+   "propostas_por_tipo": {
+    "Indicação": 442,
+    "Projeto de Lei": 68,
+    "Indicação Legislativa": 32,
+    "Emenda à LOA - IMPOSITIVA": 17,
+    "Projeto de Resolução": 12,
+    "Requerimento de Inclusão": 8,
+    "Encaminhamento de Título de Cidadania Petropolitana": 5,
+    "Encaminhamento de Medalha de Koeler": 4,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 4,
+    "Encaminhamento de Título de Utilidade Pública": 2,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2
+   },
+   "como_primeiro_autor": 596,
+   "perfil_oficial_mandato": {
+    "total": 667,
+    "leis_aprovadas": 17,
+    "por_tipo": {
+     "Indicação": 442,
+     "Projeto de Lei": 68,
+     "Indicação Legislativa": 32,
+     "Moção": 27,
+     "Emenda à LOA - IMPOSITIVA": 17,
+     "Projeto de Resolução": 12,
+     "Requerimento de Inclusão": 8,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 5,
+     "Encaminhamento de Título de Cidadania Petropolitana": 5,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 4,
+     "Encaminhamento de Destaque Empresarial": 4,
+     "Encaminhamento de Medalha de Koeler": 4,
+     "Encaminhamento de Premiação de Educador Nota 10": 4,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 4,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+     "Encaminhamento do Prêmio Padre Quinha": 4,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 3,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
+     "Encaminhamento de Título de Utilidade Pública": 2,
+     "Encaminhamento do Prêmio Chico Mendes": 2,
+     "Encaminhamento do Prêmio de Destaque Rural": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Prêmio Ivan Xavier": 2,
+     "Moção de Repúdio": 1,
+     "Requerimento de Informação": 1
+    }
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/27"
+   },
+   "categorias": {
+    "pedidos": {
+     "lista": 442,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "cobrancas": {
+     "lista": 0,
+     "sem_lista": 1,
+     "sem_lista_tipos": {
+      "Requerimento de Informação": 1
+     }
+    },
+    "leis": {
+     "lista": 98,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "orcamento": {
+     "lista": 17,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "homenagens": {
+     "lista": 31,
+     "sem_lista": 42,
+     "sem_lista_tipos": {
+      "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 5,
+      "Encaminhamento ao Prêmio Personalidade do Ano": 4,
+      "Encaminhamento de Destaque Empresarial": 4,
+      "Encaminhamento de Premiação de Educador Nota 10": 4,
+      "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+      "Encaminhamento do Prêmio Padre Quinha": 4,
+      "Encaminhamento de Selo ou Certificado de Acessibilidade": 3,
+      "Encaminhamento de Diploma de HONRA AO MÉRITO": 2,
+      "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+      "Encaminhamento do Prêmio Chico Mendes": 2,
+      "Encaminhamento do Prêmio de Destaque Rural": 2,
+      "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+      "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+      "Prêmio Ivan Xavier": 2
+     }
+    },
+    "mocoes": {
+     "lista": 0,
+     "sem_lista": 28,
+     "sem_lista_tipos": {
+      "Moção": 27,
+      "Moção de Repúdio": 1
+     }
+    },
+    "pauta": {
+     "lista": 8,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    },
+    "outros": {
+     "lista": 0,
+     "sem_lista": 0,
+     "sem_lista_tipos": {}
+    }
+   }
+  }
+ ]
+}

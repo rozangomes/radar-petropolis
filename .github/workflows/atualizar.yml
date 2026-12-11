@@ -1,0 +1,78 @@
+# Robô do Radar Petrópolis.
+# Todo dia de madrugada: coleta os dados oficiais, confere e republica o site.
+# Se a coleta falhar ou vier estranha, o robô para, nada é gravado e o site continua com a última versão boa.
+name: Atualizar e publicar
+
+on:
+  schedule:
+    - cron: "0 6 * * *"        # 06:00 UTC = 03:00 em Brasília
+  workflow_dispatch:
+    inputs:
+      sapl:
+        description: "Coletar também o histórico do SAPL (2021-2024)?"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["site/**"]         # mudança no site feita à mão: só republica, sem coletar
+
+permissions:
+  contents: write              # gravar os dados novos no repositório
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Coletar dados oficiais
+        env:
+          TZ: America/Sao_Paulo
+        run: |
+          # O SAPL é histórico: coleta completa só aos domingos ou quando pedida à mão.
+          if [ "$(date +%u)" = "7" ] || [ "${{ inputs.sapl }}" = "true" ]; then
+            python coleta/coletar.py
+          else
+            python coleta/coletar.py --sem-sapl
+          fi
+
+      - name: Gravar dados novos no repositório
+        run: |
+          git config user.name "radar-petropolis-robo"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/dados
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "Dados atualizados em $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M')"
+            git push
+          fi
+
+  publicar:
+    needs: coletar
+    if: always() && (needs.coletar.result == 'success' || needs.coletar.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main             # pega também o commit de dados feito agora há pouco
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

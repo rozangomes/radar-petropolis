@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Configurações locais do Claude / editor
+.claude/
+
+# Não publicar:
+# - o manual original (PDF de outro autor, com direitos autorais);
+# - o rascunho do pedido de acesso à informação (vai ter seu nome e é enviado por você).
+Como-criar-o-Radar-da-sua-cidade.pdf
+PEDIDO-ESIC-CAMARA-PETROPOLIS.md
