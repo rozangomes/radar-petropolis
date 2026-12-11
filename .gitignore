@@ -10,3 +10,6 @@ __pycache__/
 # - o rascunho do pedido de acesso à informação (vai ter seu nome e é enviado por você).
 Como-criar-o-Radar-da-sua-cidade.pdf
 PEDIDO-ESIC-CAMARA-PETROPOLIS.md
+
+# Registro local do agendamento
+coleta/atualizacao.log
