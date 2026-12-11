@@ -12,6 +12,7 @@ import urllib.request
 
 API = "https://cmpetropolis.eloweb.net/portaltransparencia-api/api"
 PORTAL = "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+PORTAL_DIARIAS = "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
 NATUREZA_VEREADOR = 15
 UA = "RadarPetropolis/0.1 (projeto civico; coleta de dados publicos em baixo volume)"
 PAUSA = 0.6
@@ -54,8 +55,28 @@ def coletar(anos):
     return pessoas
 
 
+def coletar_diarias(anos):
+    """Diárias de viagem pagas pela Câmara, agrupadas pelo nome do beneficiado (sem o apelido entre parênteses)."""
+    por_nome = {}
+    for ano in anos:
+        lista = _get("/diarias?size=1000", ano)["content"]
+        time.sleep(PAUSA)
+        for d in lista:
+            valor = round(float(d.get("gastosTotais") or d.get("valorEmpenho") or 0) - float(d.get("valorAnulado") or 0), 2)
+            if valor <= 0:
+                continue
+            nome = _n(re.sub(r"\(.*?\)", "", d.get("nome") or ""))
+            por_nome.setdefault(nome, []).append({
+                "saida": d.get("dataSaida"), "retorno": d.get("dataRetorno"), "destino": d.get("destino"),
+                "dias": d.get("quantidadeDiarias"), "valor": valor, "empenho": d.get("displayEmpenho"),
+                "motivo": (d.get("motivo") or "").strip(),
+            })
+    return por_nome
+
+
 def aplicar(vereadores, anos):
     pessoas = coletar(anos)
+    diarias = coletar_diarias(anos)
     usados = set()
     for v in vereadores:
         alvo = None
@@ -69,7 +90,10 @@ def aplicar(vereadores, anos):
             alvo = cands[0] if len(cands) == 1 else None
         if not alvo:
             v["salario"] = None
+            v["diarias"] = None
             continue
+        viagens = sorted(diarias.get(alvo, []), key=lambda x: x["saida"] or "", reverse=True)
+        v["diarias"] = {"total": round(sum(x["valor"] for x in viagens), 2), "viagens": viagens, "fonte": PORTAL_DIARIAS}
         usados.add(alvo)
         p = pessoas[alvo]
         meses = dict(sorted(p["meses"].items()))

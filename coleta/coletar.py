@@ -250,7 +250,10 @@ def resumo_salarios(vereadores):
     if not com:
         return None
     meses = sorted({m for s in com for m in s["meses"]})
+    diarias = round(sum((v.get("diarias") or {}).get("total", 0) for v in vereadores), 2)
     return {
+        "total_diarias": diarias,
+        "viagens": sum(len((v.get("diarias") or {}).get("viagens", [])) for v in vereadores),
         "total_bruto": round(sum(s["total_bruto"] for s in com), 2),
         "primeiro_mes": meses[0], "ultimo_mes": meses[-1],
         "subsidio_atual": max((s["subsidio_atual"] or 0) for s in com),
@@ -309,6 +312,7 @@ def main():
         antigos = {v["slug"]: v.get("salario") for v in velho["vereadores"]}
         for v in vereadores:
             v["salario"] = antigos.get(v["slug"])
+            v["diarias"] = {x["slug"]: x.get("diarias") for x in velho["vereadores"]}.get(v["slug"])
         print("   salarios reaproveitados da ultima coleta")
     conferir(vereadores, velho)
 

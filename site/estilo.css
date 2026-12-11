@@ -211,3 +211,8 @@ ul.bairros a { text-decoration: none; font-weight: 600; }
 .serra { display: block; width: 100vw; max-width: none; height: 46px; margin: -46px 0 0 calc(50% - 50vw); fill: var(--serra); }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+table.conta { width: 100%; margin: 10px 0 4px; }
+table.conta td:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+ul.viagens { list-style: none; margin: 0; padding: 0 16px 14px; }
+ul.viagens li { padding: 10px 0; border-top: 1px solid var(--linha); line-height: 1.45; }

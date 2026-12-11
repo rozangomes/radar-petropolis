@@ -136,6 +136,11 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -239,6 +244,11 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -393,6 +403,11 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -518,6 +533,11 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -691,6 +711,57 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 20250.0,
+    "viagens": [
+     {
+      "saida": "2026-12-01",
+      "retorno": "2026-12-02",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "260/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 01 e 02 DE DEZEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1455/2026. PARA REUINÃO COM PARLAMENTARES"
+     },
+     {
+      "saida": "2026-05-12",
+      "retorno": "2026-05-13",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "104/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 572/2026. CAPTAÇÃO DE RECURSOS FEDERAIS DESTINADOS AO MUNICIPIO JUNTO A PARLAMENTARES"
+     },
+     {
+      "saida": "2025-10-13",
+      "retorno": "2025-10-15",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "393/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 13 E 15 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1077/2025.CAPTAR RECURSOS FEDERAIS DESTINADOS A SECRETARIA MUNICIPAL DE SAUDE"
+     },
+     {
+      "saida": "2025-05-19",
+      "retorno": "2025-05-20",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "290/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(duas) DIÁRIAS, CONFORME PROCESSO ADM CMP 546/2025. PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
+     },
+     {
+      "saida": "2025-05-13",
+      "retorno": "2025-05-14",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "284/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(duas) DIÁRIAS, CONFORME PROCESSO ADM CMP 533 /2025. PARTICIPAR DE REUNIÃO COM PARLAMENTARES PARA CAPTAÇÃO DE RECURSOS FINANCEIROS PARA O MUNICIPIO"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -851,6 +922,11 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1004,6 +1080,30 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 8100.0,
+    "viagens": [
+     {
+      "saida": "2026-11-17",
+      "retorno": "2026-11-18",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "242/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 17,18 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1360/2026. PARA REUINÃO COM PARLAMENTAR"
+     },
+     {
+      "saida": "2026-06-30",
+      "retorno": "2026-07-01",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "149/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 30/06 E01/07 DE 2026, CONFORME PROCESSO ADM CMP 817/2026. PARTICIPAR DE REUNIÃO JUNTO A PARLAMENTARES PARA CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1186,6 +1286,11 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1372,6 +1477,11 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1469,6 +1579,11 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1660,6 +1775,21 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 8100.0,
+    "viagens": [
+     {
+      "saida": "2026-03-26",
+      "retorno": "2026-03-29",
+      "destino": "PORTO ALEGRE / RS",
+      "dias": 4,
+      "valor": 8100.0,
+      "empenho": "67/2026",
+      "motivo": "DESPESA DE VIAGEM PARA PORTO ALEGRE/RS, REFERENTE A 4(QUATRO) DIÁRIAS ENTRE OS DIAS 26/03/2026 ATÉ 29/03/2026 , CONFORME PROCESSO ADM CMP 104/2026. PARTICIPAR DA 1° CONFERENCIA INTERNACIONAL ANTIFASCISTA"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1843,6 +1973,48 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 16200.0,
+    "viagens": [
+     {
+      "saida": "2026-11-24",
+      "retorno": "2026-11-25",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "246/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 24 e 25 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1398/2026. PARA REUINÃO COM PARLAMENTARES"
+     },
+     {
+      "saida": "2025-07-09",
+      "retorno": "2025-07-10",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "329/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 736/2025. PARTICIPAR DE REUNIOES DE INTERESSE DO MUNICIPIO"
+     },
+     {
+      "saida": "2025-06-09",
+      "retorno": "2025-06-10",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "307/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(duas) DIÁRIAS, CONFORME PROCESSO ADM CMP 625/2025. PARTICIPAR DE REUNIÕES DE INTERESSE DO MUNICIPIO E CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO"
+     },
+     {
+      "saida": "2025-05-06",
+      "retorno": "2025-05-07",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "279/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 409/2025. CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO  ATRAVES DE REUNIÃO COM PARLAMENTARES."
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -2029,6 +2201,11 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -2226,6 +2403,57 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 28350.0,
+    "viagens": [
+     {
+      "saida": "2026-03-18",
+      "retorno": "2026-03-20",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "63/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS PARA OS DIAS 18, 19 E 20 DE MARÇO DE 2026, CONFORME PROCESSO ADM CMP 357/2026. PARTICIPAR DE REUNIÃO EM GABINETE DE DEPUTADO"
+     },
+     {
+      "saida": "2025-10-14",
+      "retorno": "2025-10-16",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "398/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 1119/2025.CAPTAÇÃO DE RECURSOS PARA O MUNICIPIO"
+     },
+     {
+      "saida": "2025-08-12",
+      "retorno": "2025-08-14",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "352/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3(TRES) DIÁRIAS, CONFORME PROCESSO ADM CMP 846/2025.PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
+     },
+     {
+      "saida": "2025-04-29",
+      "retorno": "2025-04-30",
+      "destino": "SAO PAULO / SP",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "280/2025",
+      "motivo": "DESPESA DE VIAGEM PARA SÃO PAULO, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 488/2025. PARA PARTICIPAR DO LEILÃO DE CONCESSÃO DA BR-040"
+     },
+     {
+      "saida": "2025-04-08",
+      "retorno": "2025-04-10",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "264/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 419/2025. PARA ADESÃO DO PRONAMPE E PARTICIPAR DE AUDIENCIA PUBLICA."
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -2398,6 +2626,21 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 6075.0,
+    "viagens": [
+     {
+      "saida": "2026-11-17",
+      "retorno": "2026-11-19",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "240/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS PARA OS DIAS 17,18,19 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1274/2026. PARA REUINÃO COM PARLAMENTAR"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -2586,6 +2829,21 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 6075.0,
+    "viagens": [
+     {
+      "saida": "2025-09-22",
+      "retorno": "2025-09-26",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "379/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASÍLIA - DF, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 975/2024. PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -2771,6 +3029,39 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 12150.0,
+    "viagens": [
+     {
+      "saida": "2026-06-29",
+      "retorno": "2026-06-30",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "139/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS29 E 30 DE JUNHO DE 2026, CONFORME PROCESSO ADM CMP 770/2026 PARTICIPAR DO ENCONTRO NACIONAL DE PARLAMENTARES MUNICIPAIS E ESTADUAIS DO BRASIL- MAIS MULHERES MAIS DIREITOS"
+     },
+     {
+      "saida": "2025-10-22",
+      "retorno": "2025-10-25",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "407/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 22 a 25 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1053/2025.PARTICIPAR DA CONFERENCIA NACIONAL DOS DIREITO DAS PESSOAS LGBTQIA+"
+     },
+     {
+      "saida": "2025-10-17",
+      "retorno": "2025-10-18",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "395/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 17 E 18 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1052/2025.COM O OBJETIVO DE TRATAR DE AÇÕES VOLTADAS À POPULARIZAÇÃO DA CIENCIA NO MUNICIPIO DE PETROPOLIS"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -2946,6 +3237,21 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 4050.0,
+    "viagens": [
+     {
+      "saida": "2026-08-13",
+      "retorno": "2026-08-14",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "172/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 13 e 14 DE AGOSTO DE 2026, CONFORME PROCESSO ADM CMP 1018/2026.PARTICIPAR DE REUNIÃO JUNTO AO GABINETE DE DEPUTADO E PARTICIPAR DE REUNIÃO JUNTO A ANTT"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -3115,6 +3421,57 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 22275.0,
+    "viagens": [
+     {
+      "saida": "2026-05-12",
+      "retorno": "2026-05-13",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "105/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 588/2026. AQUISIÇÃO DE EMENDAS ORÇAMENTARIAS ESSENCIAIS AOS SERVIÇOS PUBLICOS"
+     },
+     {
+      "saida": "2026-03-04",
+      "retorno": "2026-03-05",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "61/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 04 e 05 DE MARÇO DE 2026, CONFORME PROCESSO ADM CMP 304/2026. A VIAGEM TEM POR OBJETIVO CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO ATRAVES DE REUNIÕES AGENDADAS COM PARLAMENTARES"
+     },
+     {
+      "saida": "2025-12-02",
+      "retorno": "2025-12-03",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "440/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 02 e 03 DE DEZEMBRO DE 2025, CONFORME PROCESSO ADM CMP 1334/2025, PARA REALIZAR AGENDA COM DEPUTADOS"
+     },
+     {
+      "saida": "2025-10-13",
+      "retorno": "2025-10-15",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "394/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 13 E 15 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1108/2025. CAPTAR EMENDAS EXTRAS PARA O MUNICIPIO"
+     },
+     {
+      "saida": "2025-04-08",
+      "retorno": "2025-04-10",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "260/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 384/2025. PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -3275,10 +3632,36 @@
      ]
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
+   "diarias": {
+    "total": 10125.0,
+    "viagens": [
+     {
+      "saida": "2026-11-24",
+      "retorno": "2026-11-25",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "245/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 24 e 25 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1409/2026. PARA REUINÃO COM PARLAMENTARES"
+     },
+     {
+      "saida": "2025-08-26",
+      "retorno": "2025-08-28",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "365/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3(TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 919/2025 PARTICIPAR DE REUNIÃO CUJO ESCOPO PRINCIPAL É O DETALHAMENTO DE METAS A SEREM PERSEGUIDAS EM 2026"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   }
  ],
  "salarios": {
+  "total_diarias": 141750.0,
+  "viagens": 30,
   "total_bruto": 5022443.13,
   "primeiro_mes": "2025-01",
   "ultimo_mes": "2026-11",

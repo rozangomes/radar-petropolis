@@ -70,9 +70,9 @@ async function paginaInicial(meta) {
       <p class="lema"><strong>Raio-X da Câmara de Petrópolis-RJ.</strong> O que cada vereador apresentou desde a posse, com o link oficial de cada número.</p>
       </div>
       <div class="painel">
-        ${S ? `<div class="rot">Salário pago aos vereadores desde a posse</div>
-        <div class="gigante dinheiro">${valorR(S.total_bruto)}</div>
-        <div class="pe">valor bruto da folha oficial da Câmara, de ${fmtMes(S.primeiro_mes)} a ${fmtMes(S.ultimo_mes)} · subsídio atual: ${fmtR(S.subsidio_atual)} por mês · <a href="${esc(S.fonte)}" target="_blank" rel="noopener">ver no Portal da Transparência ↗</a></div>
+        ${S ? `<div class="rot">Pago pela Câmara aos vereadores desde a posse</div>
+        <div class="gigante dinheiro">${valorR(S.total_bruto + (S.total_diarias || 0))}</div>
+        <div class="pe">salário bruto ${fmtR(S.total_bruto)} + diárias de viagem ${fmtR(S.total_diarias || 0)} (${S.viagens || 0} viagens), de ${fmtMes(S.primeiro_mes)} a ${fmtMes(S.ultimo_mes)} · subsídio atual: ${fmtR(S.subsidio_atual)} por mês · <a href="${esc(S.fonte)}" target="_blank" rel="noopener">ver no Portal da Transparência ↗</a></div>
         <div class="painel-linha"><b>${fmtN(total)}</b> propostas apresentadas no mesmo período, segundo o perfil oficial de cada vereador</div>`
         : `<div class="rot">Propostas apresentadas pelos ${meta.vereadores.length} vereadores</div>
         <div class="gigante">${fmtN(total)}</div>
@@ -148,24 +148,35 @@ async function paginaInicial(meta) {
 function blocoSalario(v) {
   const s = v.salario;
   if (!s) return "";
+  const d = v.diarias || { total: 0, viagens: [], fonte: "" };
   const meses = Object.entries(s.meses);
   const saiu = s.periodos.every(([, fim]) => fim);
   const periodos = s.periodos.map(([i, f]) => `${fmtData(i)} a ${f ? fmtData(f) : "hoje"}`).join("; ");
+  const nm = meses.length === 1 ? "1 mês pago" : `${meses.length} meses pagos`;
+  const nv = d.viagens.length === 1 ? "1 viagem" : `${d.viagens.length} viagens`;
   return `
-    <h2>Salário</h2>
+    <h2>Quanto recebeu</h2>
     <div class="resumo salario">
-      <div class="caixa"><div class="rot">Salário bruto recebido</div>
-        <div class="grande-num dinheiro"><a href="${esc(s.fonte)}" target="_blank" rel="noopener">${valorR(s.total_bruto)}</a></div>
-        <div class="mudo">de ${fmtMes(meses[0][0])} a ${fmtMes(s.ultimo_mes)}, em ${meses.length} ${meses.length === 1 ? "mês" : "meses"} pagos</div></div>
+      <div class="caixa"><div class="rot">Total recebido da Câmara</div>
+        <div class="grande-num dinheiro">${valorR(s.total_bruto + d.total)}</div>
+        <div class="mudo">de ${fmtMes(meses[0][0])} a ${fmtMes(s.ultimo_mes)}: salário bruto + diárias de viagem</div></div>
       <div class="caixa"><div class="rot">${saiu ? "Último subsídio mensal" : "Subsídio mensal atual"}</div>
-        <div class="grande-num dinheiro"><a href="${esc(s.fonte)}" target="_blank" rel="noopener">${valorR(s.subsidio_atual)}</a></div>
+        <div class="grande-num dinheiro">${valorR(s.subsidio_atual)}</div>
         <div class="mudo">valor fixo do cargo, igual para todos os vereadores</div></div>
     </div>
+    <table class="votos conta">
+      <tr><td>Salário bruto (${nm})</td><td><a href="${esc(s.fonte)}" target="_blank" rel="noopener">${fmtR(s.total_bruto)}</a></td></tr>
+      <tr><td>Diárias de viagem (${d.viagens.length ? nv : "nenhuma"})</td><td><a href="${esc(d.fonte || "")}" target="_blank" rel="noopener">${fmtR(d.total)}</a></td></tr>
+      <tr><td><b>Total</b></td><td><b>${fmtR(s.total_bruto + d.total)}</b></td></tr>
+    </table>
     <p class="mudo">Período no cargo, segundo a folha da Câmara: ${periodos}.${saiu ? " Não está mais no cargo." : ""}</p>
-    <details class="tipo"><summary><span>Mês a mês</span><span class="qtd">${meses.length}</span></summary>
+    <details class="tipo"><summary><span>Salário mês a mês</span><span class="qtd">${meses.length}</span></summary>
       <table class="votos" style="margin:0 16px 14px;width:calc(100% - 32px)">${meses.slice().reverse().map(([m, val]) => `<tr><td>${fmtMes(m)}</td><td>${fmtR(val)}</td></tr>`).join("")}</table>
     </details>
-    <p class="mudo">Fonte: folha de pagamento no <a href="${esc(s.fonte)}" target="_blank" rel="noopener">Portal da Transparência da Câmara</a>. Valores brutos, antes dos descontos de imposto e previdência. Mês com valor diferente do subsídio pode ter pagamento proporcional (entrada, saída ou licença) ou adicional por cargo na Mesa Diretora.</p>`;
+    ${d.viagens.length ? `<details class="tipo"><summary><span>Viagens pagas com diárias</span><span class="qtd">${d.viagens.length}</span></summary>
+      <ul class="viagens">${d.viagens.map((x) => `<li><b>${esc(x.destino || "")}</b> · ${fmtData(x.saida)}${x.retorno && x.retorno !== x.saida ? " a " + fmtData(x.retorno) : ""} · ${x.dias} ${x.dias == 1 ? "diária" : "diárias"} · <b>${fmtR(x.valor)}</b><br><span class="mudo">${esc(x.motivo)} (empenho ${esc(x.empenho || "")})</span></li>`).join("")}</ul>
+    </details>` : ""}
+    <p class="mudo">Fonte: <a href="${esc(s.fonte)}" target="_blank" rel="noopener">folha de pagamento</a> e <a href="${esc(d.fonte || "")}" target="_blank" rel="noopener">diárias</a> no Portal da Transparência da Câmara. Valores brutos, antes dos descontos de imposto e previdência. Segundo a própria Câmara, os vereadores de Petrópolis não recebem verba de gabinete nem 13º salário. Mês com valor diferente do subsídio pode ter pagamento proporcional (entrada, saída ou licença) ou adicional por cargo na Mesa Diretora.</p>`;
 }
 
 /* ---------------- ficha do vereador ---------------- */
