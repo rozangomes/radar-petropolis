@@ -204,13 +204,12 @@ ul.bairros a { text-decoration: none; font-weight: 600; }
 @media (min-width: 720px) { ul.bairros { columns: 3; } }
 
 /* ---------- rodapé ---------- */
-.rodape { margin-top: 60px; background: var(--serra); color: rgba(251, 248, 242, .85); font-size: .9rem; }
+.rodape { margin-top: 60px; background: var(--serra); border-top: 4px solid var(--ouro); color: rgba(251, 248, 242, .85); font-size: .9rem; }
 .rodape-dentro { max-width: 880px; margin: 0 auto; padding: 8px 18px 44px; position: relative; }
 .rodape a { color: var(--ouro-claro); }
 .rodape .mudo { color: rgba(251, 248, 242, .6); }
 .rodape-marca { font: 700 1.2rem var(--marca); text-transform: uppercase; letter-spacing: .02em; color: var(--papel); margin: 18px 0 8px; }
 .rodape-marca strong { font-weight: 900; color: var(--ouro); }
-.serra { display: block; width: 100vw; max-width: none; height: 46px; margin: -46px 0 0 calc(50% - 50vw); fill: var(--serra); }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
