@@ -4,8 +4,11 @@
 name: Atualizar e publicar
 
 on:
-  schedule:
-    - cron: "0 6 * * *"        # 06:00 UTC = 03:00 em Brasília
+  # Coleta agendada desligada: o SICAM (atrás do Cloudflare) recusa os computadores do GitHub (erro 403).
+  # A coleta roda no computador do projeto e envia os dados; o envio dispara a publicação abaixo.
+  # Para tentar de novo aqui, descomente as duas linhas:
+  # schedule:
+  #   - cron: "0 6 * * *"      # 06:00 UTC = 03:00 em Brasília
   workflow_dispatch:
     inputs:
       sapl:
@@ -14,7 +17,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["site/**"]         # mudança no site feita à mão: só republica, sem coletar
+    paths: ["site/**"]         # dados ou site enviados do computador: só republica, sem coletar
 
 permissions:
   contents: write              # gravar os dados novos no repositório

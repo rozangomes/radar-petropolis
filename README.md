@@ -36,7 +36,9 @@ Site que mostra, só com dados oficiais da Câmara Municipal de Petrópolis-RJ, 
 
 ## O robô (GitHub Actions)
 
-- **Quando roda:** todo dia às 3h (horário de Brasília). Também dá para rodar à mão em *Actions → Atualizar e publicar → Run workflow*.
+- **Site no ar:** https://rozangomes.github.io/radar-petropolis/ (repositório: https://github.com/rozangomes/radar-petropolis).
+- **Importante (11/12/2026):** o SICAM recusa a coleta feita dos computadores do GitHub (erro 403 do Cloudflare). Por isso a coleta agendada no GitHub está desligada. A coleta roda no seu computador (`python -I coleta/coletar.py --sem-sapl`) e os dados são enviados com `git add site/dados`, `git commit` e `git push`. Cada envio republica o site sozinho.
+- **Quando roda:** à mão, em *Actions → Atualizar e publicar → Run workflow* (útil para testar se o bloqueio acabou).
 - **O que faz:** coleta o SICAM, confere, grava os dados no repositório (fica o histórico de cada mudança) e republica o site no GitHub Pages.
 - **SAPL (2021–2024):** é histórico, então só é coletado de novo aos domingos ou quando você marca a opção ao rodar à mão. Nos outros dias o robô reaproveita a última coleta.
 - **Trava de segurança:** o robô para sem gravar nem publicar nada se vierem 3 vereadores a menos que na última versão, se o total de propostas cair mais de 5%, ou se o total oficial de alguém cair mais de 10% ou não for lido. O site continua com a última versão boa, e o GitHub manda um e-mail avisando da falha.
