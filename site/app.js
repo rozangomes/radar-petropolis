@@ -12,6 +12,7 @@ const cache = {};
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmtN = (n) => Number(n).toLocaleString("pt-BR");
 const fmtR = (n) => Number(n).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+const valorR = (n) => `<span class="rs">R$</span>${Number(n).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
 const fmtMes = (ym) => { const [a, m] = ym.split("-"); return `${MESES[+m - 1]}/${a}`; };
 const fmtData = (iso) => { const [a, m, d] = iso.split("-"); return `${d}/${m}/${a}`; };
@@ -70,7 +71,7 @@ async function paginaInicial(meta) {
       </div>
       <div class="painel">
         ${S ? `<div class="rot">Salário pago aos vereadores desde a posse</div>
-        <div class="gigante dinheiro">${fmtR(S.total_bruto)}</div>
+        <div class="gigante dinheiro">${valorR(S.total_bruto)}</div>
         <div class="pe">valor bruto da folha oficial da Câmara, de ${fmtMes(S.primeiro_mes)} a ${fmtMes(S.ultimo_mes)} · subsídio atual: ${fmtR(S.subsidio_atual)} por mês · <a href="${esc(S.fonte)}" target="_blank" rel="noopener">ver no Portal da Transparência ↗</a></div>
         <div class="painel-linha"><b>${fmtN(total)}</b> propostas apresentadas no mesmo período, segundo o perfil oficial de cada vereador</div>`
         : `<div class="rot">Propostas apresentadas pelos ${meta.vereadores.length} vereadores</div>
@@ -152,12 +153,12 @@ function blocoSalario(v) {
   const periodos = s.periodos.map(([i, f]) => `${fmtData(i)} a ${f ? fmtData(f) : "hoje"}`).join("; ");
   return `
     <h2>Salário</h2>
-    <div class="resumo">
+    <div class="resumo salario">
       <div class="caixa"><div class="rot">Salário bruto recebido</div>
-        <div class="grande-num"><a href="${esc(s.fonte)}" target="_blank" rel="noopener">${fmtR(s.total_bruto)}</a></div>
+        <div class="grande-num dinheiro"><a href="${esc(s.fonte)}" target="_blank" rel="noopener">${valorR(s.total_bruto)}</a></div>
         <div class="mudo">de ${fmtMes(meses[0][0])} a ${fmtMes(s.ultimo_mes)}, em ${meses.length} ${meses.length === 1 ? "mês" : "meses"} pagos</div></div>
       <div class="caixa"><div class="rot">${saiu ? "Último subsídio mensal" : "Subsídio mensal atual"}</div>
-        <div class="grande-num"><a href="${esc(s.fonte)}" target="_blank" rel="noopener">${fmtR(s.subsidio_atual)}</a></div>
+        <div class="grande-num dinheiro"><a href="${esc(s.fonte)}" target="_blank" rel="noopener">${valorR(s.subsidio_atual)}</a></div>
         <div class="mudo">valor fixo do cargo, igual para todos os vereadores</div></div>
     </div>
     <p class="mudo">Período no cargo, segundo a folha da Câmara: ${periodos}.${saiu ? " Não está mais no cargo." : ""}</p>

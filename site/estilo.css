@@ -85,7 +85,13 @@ h2 { font-size: clamp(1.3rem, 3.6vw, 1.6rem); line-height: 1.2; margin: 38px 0 1
 .painel .gigante { font: 900 clamp(2.8rem, 12vw, 4.4rem)/1 var(--titulo); letter-spacing: -.03em; margin: 8px 0 6px; font-variant-numeric: tabular-nums; }
 .painel .pe { font-size: .88rem; opacity: .85; position: relative; }
 .painel .pe a { color: var(--ouro-claro); }
-.painel .gigante.dinheiro { font-size: clamp(2.2rem, 9.5vw, 3.4rem); }
+/* valores em reais: fonte sem serifa e tamanho medido pela largura do próprio quadro, para nunca ser cortado */
+.painel, .resumo .caixa { container-type: inline-size; }
+.dinheiro { font-family: "Instrument Sans", system-ui, sans-serif !important; font-weight: 700 !important; letter-spacing: -.02em !important; line-height: 1.1 !important; font-variant-numeric: tabular-nums lining-nums; white-space: nowrap; }
+.dinheiro .rs { font-size: .5em; font-weight: 600; margin-right: .18em; vertical-align: .62em; opacity: .85; }
+.painel .gigante.dinheiro { font-size: min(3.4rem, 14.5cqi); }
+.grande-num.dinheiro { font-size: min(2.3rem, 13cqi); }
+@media (max-width: 520px) { .resumo.salario { flex-direction: column; } .resumo.salario .caixa { width: 100%; box-sizing: border-box; } }
 .painel-linha { position: relative; margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(251, 248, 242, .18); font-size: .9rem; opacity: .9; }
 .painel-linha b { font: 800 1.35rem/1 var(--titulo); color: var(--ouro); margin-right: 4px; }
 .numeros { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 10px 0 0; }
