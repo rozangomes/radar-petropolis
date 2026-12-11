@@ -204,7 +204,7 @@ ul.bairros a { text-decoration: none; font-weight: 600; }
 @media (min-width: 720px) { ul.bairros { columns: 3; } }
 
 /* ---------- rodapé ---------- */
-.rodape { margin-top: 60px; background: var(--serra); border-top: 4px solid var(--ouro); color: rgba(251, 248, 242, .85); font-size: .9rem; }
+.rodape { margin-top: 110px; background: var(--serra); position: relative; color: rgba(251, 248, 242, .85); font-size: .9rem; }
 .rodape-dentro { max-width: 880px; margin: 0 auto; padding: 8px 18px 44px; position: relative; }
 .rodape a { color: var(--ouro-claro); }
 .rodape .mudo { color: rgba(251, 248, 242, .6); }
@@ -217,3 +217,8 @@ table.conta { width: 100%; margin: 10px 0 4px; }
 table.conta td:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 ul.viagens { list-style: none; margin: 0; padding: 0 16px 14px; }
 ul.viagens li { padding: 10px 0; border-top: 1px solid var(--linha); line-height: 1.45; }
+
+/* silhueta da serra sobre o rodapé: duas camadas de morros com curvas suaves */
+.serra { position: absolute; left: 0; bottom: calc(100% - 1px); width: 100%; height: clamp(50px, 7vw, 90px); display: block; }
+.serra .s-fundo { fill: var(--serra-3); opacity: .45; }
+.serra .s-frente { fill: var(--serra); }
