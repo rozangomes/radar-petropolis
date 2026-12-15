@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-11T17:37-03:00",
+ "atualizado_em": "2026-12-15T10:09-03:00",
  "periodo_propostas": [
   "2025-01-01",
-  "2026-12-11"
+  "2026-12-15"
  ],
  "fontes": {
   "sicam": "https://petropolis.sicam.app/areapublica/",
@@ -50,6 +50,15 @@
    "explica": "Documentos que não se encaixam nos grupos acima."
   }
  ],
+ "salarios": {
+  "total_diarias": 141750.0,
+  "viagens": 30,
+  "total_bruto": 5022443.13,
+  "primeiro_mes": "2025-01",
+  "ultimo_mes": "2026-11",
+  "subsidio_atual": 14888.87,
+  "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+ },
  "vereadores": [
   {
    "slug": "adenilson-honorato",
@@ -79,6 +88,26 @@
      "Requerimento de Inclusão": 3,
      "Indicação Legislativa": 1
     }
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2026-02": 4962.96
+    },
+    "total_bruto": 4962.96,
+    "ultimo_mes": "2026-02",
+    "periodos": [
+     [
+      "2026-02-10",
+      "2026-02-12"
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
    },
    "categorias": {
     "pedidos": {
@@ -121,26 +150,6 @@
      "sem_lista": 0,
      "sem_lista_tipos": {}
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2026-02": 4962.96
-    },
-    "total_bruto": 4962.96,
-    "ultimo_mes": "2026-02",
-    "periodos": [
-     [
-      "2026-02-10",
-      "2026-02-12"
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 0,
-    "viagens": [],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -176,6 +185,35 @@
      "Projeto de Resolução": 1,
      "Requerimento de Inclusão": 1
     }
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2026-02": 4962.96,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 6203.7
+    },
+    "total_bruto": 130277.62,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2026-02-25",
+      "2026-11-16"
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
    },
    "categorias": {
     "pedidos": {
@@ -220,35 +258,6 @@
      "sem_lista": 0,
      "sem_lista_tipos": {}
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2026-02": 4962.96,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 6203.7
-    },
-    "total_bruto": 130277.62,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2026-02-25",
-      "2026-11-16"
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 0,
-    "viagens": [],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -311,6 +320,44 @@
     "observacao": "Assumiu a vaga do Parlamentar Fred Procópio que foi nomeado para o Cargo de Secretário de Governo.",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/24"
    },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 9616.52,
+     "2025-02": 14739.79,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87
+    },
+    "total_bruto": 212295.32,
+    "ultimo_mes": "2026-03",
+    "periodos": [
+     [
+      "2025-01-10",
+      "2025-10-22"
+     ],
+     [
+      "2025-11-05",
+      "2026-04-05"
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 1140,
@@ -370,44 +417,6 @@
      "sem_lista": 0,
      "sem_lista_tipos": {}
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 9616.52,
-     "2025-02": 14739.79,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87
-    },
-    "total_bruto": 212295.32,
-    "ultimo_mes": "2026-03",
-    "periodos": [
-     [
-      "2025-01-10",
-      "2025-10-22"
-     ],
-     [
-      "2025-11-05",
-      "2026-04-05"
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 0,
-    "viagens": [],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -465,6 +474,36 @@
     },
     "votos_total": 3895
    },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 5495.15,
+     "2025-02": 376.31,
+     "2025-11": 5969.7,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87
+    },
+    "total_bruto": 70835.01,
+    "ultimo_mes": "2026-03",
+    "periodos": [
+     [
+      "2025-01-10",
+      "2025-01-21"
+     ],
+     [
+      "2025-11-18",
+      "2026-03-31"
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 0,
@@ -508,36 +547,6 @@
      "sem_lista": 0,
      "sem_lista_tipos": {}
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 5495.15,
-     "2025-02": 376.31,
-     "2025-11": 5969.7,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87
-    },
-    "total_bruto": 70835.01,
-    "ultimo_mes": "2026-03",
-    "periodos": [
-     [
-      "2025-01-10",
-      "2025-01-21"
-     ],
-     [
-      "2025-11-18",
-      "2026-03-31"
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 0,
-    "viagens": [],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -615,6 +624,90 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/20"
    },
+   "diarias": {
+    "total": 20250.0,
+    "viagens": [
+     {
+      "saida": "2026-12-01",
+      "retorno": "2026-12-02",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "260/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 01 e 02 DE DEZEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1455/2026. PARA REUINÃO COM PARLAMENTARES"
+     },
+     {
+      "saida": "2026-05-12",
+      "retorno": "2026-05-13",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "104/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 572/2026. CAPTAÇÃO DE RECURSOS FEDERAIS DESTINADOS AO MUNICIPIO JUNTO A PARLAMENTARES"
+     },
+     {
+      "saida": "2025-10-13",
+      "retorno": "2025-10-15",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "393/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 13 E 15 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1077/2025.CAPTAR RECURSOS FEDERAIS DESTINADOS A SECRETARIA MUNICIPAL DE SAUDE"
+     },
+     {
+      "saida": "2025-05-19",
+      "retorno": "2025-05-20",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "290/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(duas) DIÁRIAS, CONFORME PROCESSO ADM CMP 546/2025. PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
+     },
+     {
+      "saida": "2025-05-13",
+      "retorno": "2025-05-14",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "284/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(duas) DIÁRIAS, CONFORME PROCESSO ADM CMP 533 /2025. PARTICIPAR DE REUNIÃO COM PARLAMENTARES PARA CAPTAÇÃO DE RECURSOS FINANCEIROS PARA O MUNICIPIO"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 7163.62,
+     "2026-04": 9925.91,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 264584.02,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2025-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 337,
@@ -678,90 +771,6 @@
       "Requerimento": 3
      }
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 7163.62,
-     "2026-04": 9925.91,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 264584.02,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2025-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 20250.0,
-    "viagens": [
-     {
-      "saida": "2026-12-01",
-      "retorno": "2026-12-02",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "260/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 01 e 02 DE DEZEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1455/2026. PARA REUINÃO COM PARLAMENTARES"
-     },
-     {
-      "saida": "2026-05-12",
-      "retorno": "2026-05-13",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "104/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 572/2026. CAPTAÇÃO DE RECURSOS FEDERAIS DESTINADOS AO MUNICIPIO JUNTO A PARLAMENTARES"
-     },
-     {
-      "saida": "2025-10-13",
-      "retorno": "2025-10-15",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "393/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 13 E 15 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1077/2025.CAPTAR RECURSOS FEDERAIS DESTINADOS A SECRETARIA MUNICIPAL DE SAUDE"
-     },
-     {
-      "saida": "2025-05-19",
-      "retorno": "2025-05-20",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "290/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(duas) DIÁRIAS, CONFORME PROCESSO ADM CMP 546/2025. PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
-     },
-     {
-      "saida": "2025-05-13",
-      "retorno": "2025-05-14",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "284/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(duas) DIÁRIAS, CONFORME PROCESSO ADM CMP 533 /2025. PARTICIPAR DE REUNIÃO COM PARLAMENTARES PARA CAPTAÇÃO DE RECURSOS FINANCEIROS PARA O MUNICIPIO"
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -835,6 +844,48 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/3"
    },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 335704.45,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2017-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 469,
@@ -885,48 +936,6 @@
       "Requerimento": 4
      }
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 335704.45,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2017-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 0,
-    "viagens": [],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -939,13 +948,13 @@
    "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/fred-procopio",
    "email_gabinete": "",
    "telefone_gabinete": "",
-   "propostas_total": 435,
+   "propostas_total": 457,
    "propostas_por_ano": {
-    "2026": 358,
+    "2026": 380,
     "2025": 77
    },
    "propostas_por_tipo": {
-    "Indicação": 353,
+    "Indicação": 375,
     "Requerimento de Inclusão": 30,
     "Projeto de Lei": 24,
     "Emenda à LOA - IMPOSITIVA": 14,
@@ -955,12 +964,12 @@
     "Emenda Aditiva": 2,
     "Projeto de Resolução": 1
    },
-   "como_primeiro_autor": 435,
+   "como_primeiro_autor": 457,
    "perfil_oficial_mandato": {
-    "total": 453,
+    "total": 475,
     "leis_aprovadas": 20,
     "por_tipo": {
-     "Indicação": 353,
+     "Indicação": 375,
      "Requerimento de Inclusão": 30,
      "Projeto de Lei": 24,
      "Emenda à LOA - IMPOSITIVA": 14,
@@ -1004,9 +1013,57 @@
     "observacao": "Assumiu o Cargo de Secretário de Governo.",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/5"
    },
+   "diarias": {
+    "total": 8100.0,
+    "viagens": [
+     {
+      "saida": "2026-11-17",
+      "retorno": "2026-11-18",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "242/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 17,18 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1360/2026. PARA REUINÃO COM PARLAMENTAR"
+     },
+     {
+      "saida": "2026-06-30",
+      "retorno": "2026-07-01",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "149/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 30/06 E01/07 DE 2026, CONFORME PROCESSO ADM CMP 817/2026. PARTICIPAR DE REUNIÃO JUNTO A PARLAMENTARES PARA CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 459.92,
+     "2025-10": 2387.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 121958.75,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2021-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
-     "lista": 353,
+     "lista": 375,
      "sem_lista": 0,
      "sem_lista_tipos": {}
     },
@@ -1056,54 +1113,6 @@
       "Requerimento": 8
      }
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 459.92,
-     "2025-10": 2387.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 121958.75,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2021-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 8100.0,
-    "viagens": [
-     {
-      "saida": "2026-11-17",
-      "retorno": "2026-11-18",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "242/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 17,18 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1360/2026. PARA REUINÃO COM PARLAMENTAR"
-     },
-     {
-      "saida": "2026-06-30",
-      "retorno": "2026-07-01",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "149/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 30/06 E01/07 DE 2026, CONFORME PROCESSO ADM CMP 817/2026. PARTICIPAR DE REUNIÃO JUNTO A PARLAMENTARES PARA CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO"
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1116,13 +1125,13 @@
    "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/gil-magno",
    "email_gabinete": "",
    "telefone_gabinete": "",
-   "propostas_total": 977,
+   "propostas_total": 979,
    "propostas_por_ano": {
-    "2026": 232,
+    "2026": 234,
     "2025": 745
    },
    "propostas_por_tipo": {
-    "Indicação": 694,
+    "Indicação": 696,
     "Indicação Legislativa": 100,
     "Projeto de Lei": 99,
     "Emenda à LOA - IMPOSITIVA": 46,
@@ -1134,12 +1143,12 @@
     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
     "Emenda Modificativa": 1
    },
-   "como_primeiro_autor": 977,
+   "como_primeiro_autor": 979,
    "perfil_oficial_mandato": {
-    "total": 1019,
+    "total": 1021,
     "leis_aprovadas": 59,
     "por_tipo": {
-     "Indicação": 694,
+     "Indicação": 696,
      "Indicação Legislativa": 100,
      "Projeto de Lei": 99,
      "Emenda à LOA - IMPOSITIVA": 46,
@@ -1192,9 +1201,51 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/6"
    },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 335704.45,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2021-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
-     "lista": 694,
+     "lista": 696,
      "sem_lista": 0,
      "sem_lista_tipos": {}
     },
@@ -1249,48 +1300,6 @@
      "sem_lista": 0,
      "sem_lista_tipos": {}
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 335704.45,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2021-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 0,
-    "viagens": [],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1303,13 +1312,13 @@
    "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/gilda-beatriz",
    "email_gabinete": "",
    "telefone_gabinete": "22 2291-9215",
-   "propostas_total": 1234,
+   "propostas_total": 1239,
    "propostas_por_ano": {
-    "2026": 452,
+    "2026": 457,
     "2025": 782
    },
    "propostas_por_tipo": {
-    "Indicação": 947,
+    "Indicação": 952,
     "Projeto de Lei": 115,
     "Indicação Legislativa": 77,
     "Emenda à LOA - IMPOSITIVA": 28,
@@ -1322,12 +1331,12 @@
     "Encaminhamento do Prêmio Amigo(a) dos Animais": 2,
     "Emenda Supressiva": 1
    },
-   "como_primeiro_autor": 1234,
+   "como_primeiro_autor": 1239,
    "perfil_oficial_mandato": {
-    "total": 1293,
+    "total": 1298,
     "leis_aprovadas": 49,
     "por_tipo": {
-     "Indicação": 947,
+     "Indicação": 952,
      "Projeto de Lei": 115,
      "Indicação Legislativa": 77,
      "Emenda à LOA - IMPOSITIVA": 28,
@@ -1381,9 +1390,51 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/7"
    },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 457.93,
+     "2025-02": 4775.75,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 312283.65,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2013-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
-     "lista": 947,
+     "lista": 952,
      "sem_lista": 0,
      "sem_lista_tipos": {}
     },
@@ -1440,48 +1491,6 @@
       "Requerimento": 6
      }
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 457.93,
-     "2025-02": 4775.75,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 312283.65,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2013-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 0,
-    "viagens": [],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1518,6 +1527,26 @@
      "Encaminhamento para o Prêmio Dra. Zilda Arns": 1,
      "Indicação Legislativa": 1
     }
+   },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14327.24,
+    "meses": {
+     "2025-02": 9551.49
+    },
+    "total_bruto": 9551.49,
+    "ultimo_mes": "2025-02",
+    "periodos": [
+     [
+      "2025-02-04",
+      "2025-02-17"
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
    },
    "categorias": {
     "pedidos": {
@@ -1564,26 +1593,6 @@
      "sem_lista": 0,
      "sem_lista_tipos": {}
     }
-   },
-   "salario": {
-    "subsidio_atual": 14327.24,
-    "meses": {
-     "2025-02": 9551.49
-    },
-    "total_bruto": 9551.49,
-    "ultimo_mes": "2025-02",
-    "periodos": [
-     [
-      "2025-02-04",
-      "2025-02-17"
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 0,
-    "viagens": [],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1677,6 +1686,58 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/18"
    },
+   "diarias": {
+    "total": 8100.0,
+    "viagens": [
+     {
+      "saida": "2026-03-26",
+      "retorno": "2026-03-29",
+      "destino": "PORTO ALEGRE / RS",
+      "dias": 4,
+      "valor": 8100.0,
+      "empenho": "67/2026",
+      "motivo": "DESPESA DE VIAGEM PARA PORTO ALEGRE/RS, REFERENTE A 4(QUATRO) DIÁRIAS ENTRE OS DIAS 26/03/2026 ATÉ 29/03/2026 , CONFORME PROCESSO ADM CMP 104/2026. PARTICIPAR DA 1° CONFERENCIA INTERNACIONAL ANTIFASCISTA"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 335704.45,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2023-02-02",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 82,
@@ -1738,58 +1799,6 @@
       "Requerimento": 9
      }
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 335704.45,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2023-02-02",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 8100.0,
-    "viagens": [
-     {
-      "saida": "2026-03-26",
-      "retorno": "2026-03-29",
-      "destino": "PORTO ALEGRE / RS",
-      "dias": 4,
-      "valor": 8100.0,
-      "empenho": "67/2026",
-      "motivo": "DESPESA DE VIAGEM PARA PORTO ALEGRE/RS, REFERENTE A 4(QUATRO) DIÁRIAS ENTRE OS DIAS 26/03/2026 ATÉ 29/03/2026 , CONFORME PROCESSO ADM CMP 104/2026. PARTICIPAR DA 1° CONFERENCIA INTERNACIONAL ANTIFASCISTA"
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -1802,13 +1811,13 @@
    "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/junior-coruja",
    "email_gabinete": "",
    "telefone_gabinete": "",
-   "propostas_total": 2527,
+   "propostas_total": 2552,
    "propostas_por_ano": {
-    "2026": 833,
+    "2026": 858,
     "2025": 1694
    },
    "propostas_por_tipo": {
-    "Indicação": 2372,
+    "Indicação": 2397,
     "Projeto de Lei": 66,
     "Requerimento de Inclusão": 40,
     "Emenda à LOA - IMPOSITIVA": 23,
@@ -1818,12 +1827,12 @@
     "Emenda Modificativa": 3,
     "Emenda Supressiva": 1
    },
-   "como_primeiro_autor": 2527,
+   "como_primeiro_autor": 2552,
    "perfil_oficial_mandato": {
-    "total": 2577,
+    "total": 2602,
     "leis_aprovadas": 54,
     "por_tipo": {
-     "Indicação": 2372,
+     "Indicação": 2397,
      "Projeto de Lei": 66,
      "Requerimento de Inclusão": 40,
      "Emenda à LOA - IMPOSITIVA": 23,
@@ -1876,9 +1885,88 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/8"
    },
+   "diarias": {
+    "total": 16200.0,
+    "viagens": [
+     {
+      "saida": "2026-11-24",
+      "retorno": "2026-11-25",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "246/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 24 e 25 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1398/2026. PARA REUINÃO COM PARLAMENTARES"
+     },
+     {
+      "saida": "2025-07-09",
+      "retorno": "2025-07-10",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "329/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 736/2025. PARTICIPAR DE REUNIOES DE INTERESSE DO MUNICIPIO"
+     },
+     {
+      "saida": "2025-06-09",
+      "retorno": "2025-06-10",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "307/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(duas) DIÁRIAS, CONFORME PROCESSO ADM CMP 625/2025. PARTICIPAR DE REUNIÕES DE INTERESSE DO MUNICIPIO E CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO"
+     },
+     {
+      "saida": "2025-05-06",
+      "retorno": "2025-05-07",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "279/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 409/2025. CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO  ATRAVES DE REUNIÃO COM PARLAMENTARES."
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 335704.45,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2021-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
-     "lista": 2372,
+     "lista": 2397,
      "sem_lista": 0,
      "sem_lista_tipos": {}
     },
@@ -1936,85 +2024,6 @@
       "Requerimento": 1
      }
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 335704.45,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2021-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 16200.0,
-    "viagens": [
-     {
-      "saida": "2026-11-24",
-      "retorno": "2026-11-25",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "246/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 24 e 25 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1398/2026. PARA REUINÃO COM PARLAMENTARES"
-     },
-     {
-      "saida": "2025-07-09",
-      "retorno": "2025-07-10",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "329/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 736/2025. PARTICIPAR DE REUNIOES DE INTERESSE DO MUNICIPIO"
-     },
-     {
-      "saida": "2025-06-09",
-      "retorno": "2025-06-10",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "307/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2(duas) DIÁRIAS, CONFORME PROCESSO ADM CMP 625/2025. PARTICIPAR DE REUNIÕES DE INTERESSE DO MUNICIPIO E CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO"
-     },
-     {
-      "saida": "2025-05-06",
-      "retorno": "2025-05-07",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "279/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 409/2025. CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO  ATRAVES DE REUNIÃO COM PARLAMENTARES."
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -2106,6 +2115,48 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/9"
    },
+   "diarias": {
+    "total": 0,
+    "viagens": [],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 335704.45,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2021-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 1832,
@@ -2164,48 +2215,6 @@
      "sem_lista": 0,
      "sem_lista_tipos": {}
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 335704.45,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2021-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 0,
-    "viagens": [],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -2218,13 +2227,13 @@
    "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/leo-franca",
    "email_gabinete": "",
    "telefone_gabinete": "",
-   "propostas_total": 540,
+   "propostas_total": 588,
    "propostas_por_ano": {
-    "2026": 250,
+    "2026": 298,
     "2025": 290
    },
    "propostas_por_tipo": {
-    "Indicação": 331,
+    "Indicação": 379,
     "Emenda Aditiva": 45,
     "Emenda à LOA - IMPOSITIVA": 43,
     "Requerimento de Inclusão": 41,
@@ -2239,12 +2248,12 @@
     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 2,
     "Emenda Supressiva": 1
    },
-   "como_primeiro_autor": 540,
+   "como_primeiro_autor": 588,
    "perfil_oficial_mandato": {
-    "total": 658,
+    "total": 706,
     "leis_aprovadas": 11,
     "por_tipo": {
-     "Indicação": 331,
+     "Indicação": 379,
      "Requerimento de Informação": 69,
      "Emenda Aditiva": 45,
      "Emenda à LOA - IMPOSITIVA": 43,
@@ -2304,9 +2313,97 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/21"
    },
+   "diarias": {
+    "total": 28350.0,
+    "viagens": [
+     {
+      "saida": "2026-03-18",
+      "retorno": "2026-03-20",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "63/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS PARA OS DIAS 18, 19 E 20 DE MARÇO DE 2026, CONFORME PROCESSO ADM CMP 357/2026. PARTICIPAR DE REUNIÃO EM GABINETE DE DEPUTADO"
+     },
+     {
+      "saida": "2025-10-14",
+      "retorno": "2025-10-16",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "398/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 1119/2025.CAPTAÇÃO DE RECURSOS PARA O MUNICIPIO"
+     },
+     {
+      "saida": "2025-08-12",
+      "retorno": "2025-08-14",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "352/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3(TRES) DIÁRIAS, CONFORME PROCESSO ADM CMP 846/2025.PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
+     },
+     {
+      "saida": "2025-04-29",
+      "retorno": "2025-04-30",
+      "destino": "SAO PAULO / SP",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "280/2025",
+      "motivo": "DESPESA DE VIAGEM PARA SÃO PAULO, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 488/2025. PARA PARTICIPAR DO LEILÃO DE CONCESSÃO DA BR-040"
+     },
+     {
+      "saida": "2025-04-08",
+      "retorno": "2025-04-10",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "264/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 419/2025. PARA ADESÃO DO PRONAMPE E PARTICIPAR DE AUDIENCIA PUBLICA."
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 335704.45,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2025-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
-     "lista": 331,
+     "lista": 379,
      "sem_lista": 0,
      "sem_lista_tipos": {}
     },
@@ -2366,6 +2463,95 @@
       "Requerimento": 15
      }
     }
+   }
+  },
+  {
+   "slug": "marquinhos-almeida",
+   "nome": "MARQUINHOS ALMEIDA",
+   "nome_completo": "ANTONIO MARCOS DE ALMEIDA CARMO",
+   "partido": "PP",
+   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001977428/58777",
+   "sicam_id": 137,
+   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/marquinhos-almeida",
+   "email_gabinete": "",
+   "telefone_gabinete": "",
+   "propostas_total": 1801,
+   "propostas_por_ano": {
+    "2026": 711,
+    "2025": 1090
+   },
+   "propostas_por_tipo": {
+    "Indicação": 1584,
+    "Projeto de Lei": 107,
+    "Indicação Legislativa": 24,
+    "Requerimento de Inclusão": 20,
+    "Emenda à LOA - IMPOSITIVA": 19,
+    "Emenda Aditiva": 17,
+    "Projeto de Resolução": 9,
+    "Emenda Modificativa": 6,
+    "Encaminhamento de Medalha de Koeler": 4,
+    "Encaminhamento do Prêmio Amigo(a) dos Animais": 3,
+    "Projeto de Lei Substitutivo": 3,
+    "Encaminhamento de Título de Cidadania Petropolitana": 2,
+    "Emenda a Lei Orgânica Municipal": 2,
+    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1
+   },
+   "como_primeiro_autor": 1801,
+   "perfil_oficial_mandato": {
+    "total": 1926,
+    "leis_aprovadas": 31,
+    "por_tipo": {
+     "Indicação": 1584,
+     "Projeto de Lei": 107,
+     "Moção": 65,
+     "Indicação Legislativa": 24,
+     "Requerimento de Informação": 22,
+     "Requerimento de Inclusão": 20,
+     "Emenda à LOA - IMPOSITIVA": 19,
+     "Emenda Aditiva": 17,
+     "Projeto de Resolução": 9,
+     "Emenda Modificativa": 6,
+     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
+     "Encaminhamento de Destaque Empresarial": 4,
+     "Encaminhamento de Medalha de Koeler": 4,
+     "Encaminhamento de Premiação de Educador Nota 10": 4,
+     "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
+     "Encaminhamento do Prêmio Padre Quinha": 4,
+     "Encaminhamento ao Prêmio Personalidade do Ano": 3,
+     "Encaminhamento do Prêmio Amigo(a) dos Animais": 3,
+     "Projeto de Lei Substitutivo": 3,
+     "Emenda a Lei Orgânica Municipal": 2,
+     "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
+     "Encaminhamento de Selo ou Certificado de Acessibilidade": 2,
+     "Encaminhamento de Título de Cidadania Petropolitana": 2,
+     "Encaminhamento do Prêmio Chico Mendes": 2,
+     "Encaminhamento do Prêmio de Destaque Rural": 2,
+     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
+     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
+     "Prêmio Ivan Xavier": 2,
+     "Encaminhamento de Diploma de HONRA AO MÉRITO": 1,
+     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1
+    }
+   },
+   "registro_mandato_2025": {
+    "titular": true,
+    "observacao": "",
+    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/25"
+   },
+   "diarias": {
+    "total": 6075.0,
+    "viagens": [
+     {
+      "saida": "2026-11-17",
+      "retorno": "2026-11-19",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "240/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS PARA OS DIAS 17,18,19 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1274/2026. PARA REUINÃO COM PARLAMENTAR"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    },
    "salario": {
     "subsidio_atual": 14888.87,
@@ -2404,134 +2590,9 @@
     ],
     "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
    },
-   "diarias": {
-    "total": 28350.0,
-    "viagens": [
-     {
-      "saida": "2026-03-18",
-      "retorno": "2026-03-20",
-      "destino": "BRASILIA / DF",
-      "dias": 3,
-      "valor": 6075.0,
-      "empenho": "63/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS PARA OS DIAS 18, 19 E 20 DE MARÇO DE 2026, CONFORME PROCESSO ADM CMP 357/2026. PARTICIPAR DE REUNIÃO EM GABINETE DE DEPUTADO"
-     },
-     {
-      "saida": "2025-10-14",
-      "retorno": "2025-10-16",
-      "destino": "BRASILIA / DF",
-      "dias": 3,
-      "valor": 6075.0,
-      "empenho": "398/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 1119/2025.CAPTAÇÃO DE RECURSOS PARA O MUNICIPIO"
-     },
-     {
-      "saida": "2025-08-12",
-      "retorno": "2025-08-14",
-      "destino": "BRASILIA / DF",
-      "dias": 3,
-      "valor": 6075.0,
-      "empenho": "352/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3(TRES) DIÁRIAS, CONFORME PROCESSO ADM CMP 846/2025.PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
-     },
-     {
-      "saida": "2025-04-29",
-      "retorno": "2025-04-30",
-      "destino": "SAO PAULO / SP",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "280/2025",
-      "motivo": "DESPESA DE VIAGEM PARA SÃO PAULO, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 488/2025. PARA PARTICIPAR DO LEILÃO DE CONCESSÃO DA BR-040"
-     },
-     {
-      "saida": "2025-04-08",
-      "retorno": "2025-04-10",
-      "destino": "BRASILIA / DF",
-      "dias": 3,
-      "valor": 6075.0,
-      "empenho": "264/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 419/2025. PARA ADESÃO DO PRONAMPE E PARTICIPAR DE AUDIENCIA PUBLICA."
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
-   }
-  },
-  {
-   "slug": "marquinhos-almeida",
-   "nome": "MARQUINHOS ALMEIDA",
-   "nome_completo": "ANTONIO MARCOS DE ALMEIDA CARMO",
-   "partido": "PP",
-   "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001977428/58777",
-   "sicam_id": 137,
-   "perfil_oficial": "https://petropolis.sicam.app/areapublica/parlamentar/marquinhos-almeida",
-   "email_gabinete": "",
-   "telefone_gabinete": "",
-   "propostas_total": 1776,
-   "propostas_por_ano": {
-    "2026": 686,
-    "2025": 1090
-   },
-   "propostas_por_tipo": {
-    "Indicação": 1559,
-    "Projeto de Lei": 107,
-    "Indicação Legislativa": 24,
-    "Requerimento de Inclusão": 20,
-    "Emenda à LOA - IMPOSITIVA": 19,
-    "Emenda Aditiva": 17,
-    "Projeto de Resolução": 9,
-    "Emenda Modificativa": 6,
-    "Encaminhamento de Medalha de Koeler": 4,
-    "Encaminhamento do Prêmio Amigo(a) dos Animais": 3,
-    "Projeto de Lei Substitutivo": 3,
-    "Encaminhamento de Título de Cidadania Petropolitana": 2,
-    "Emenda a Lei Orgânica Municipal": 2,
-    "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1
-   },
-   "como_primeiro_autor": 1776,
-   "perfil_oficial_mandato": {
-    "total": 1901,
-    "leis_aprovadas": 31,
-    "por_tipo": {
-     "Indicação": 1559,
-     "Projeto de Lei": 107,
-     "Moção": 65,
-     "Indicação Legislativa": 24,
-     "Requerimento de Informação": 22,
-     "Requerimento de Inclusão": 20,
-     "Emenda à LOA - IMPOSITIVA": 19,
-     "Emenda Aditiva": 17,
-     "Projeto de Resolução": 9,
-     "Emenda Modificativa": 6,
-     "Encaminhamento ao Prêmio Destaque Área Jurídica do Ano": 4,
-     "Encaminhamento de Destaque Empresarial": 4,
-     "Encaminhamento de Medalha de Koeler": 4,
-     "Encaminhamento de Premiação de Educador Nota 10": 4,
-     "Encaminhamento do Prêmio Denoni Pereira Alves": 4,
-     "Encaminhamento do Prêmio Padre Quinha": 4,
-     "Encaminhamento ao Prêmio Personalidade do Ano": 3,
-     "Encaminhamento do Prêmio Amigo(a) dos Animais": 3,
-     "Projeto de Lei Substitutivo": 3,
-     "Emenda a Lei Orgânica Municipal": 2,
-     "Encaminhamento de Prêmio Dona Maria de Nazaré": 2,
-     "Encaminhamento de Selo ou Certificado de Acessibilidade": 2,
-     "Encaminhamento de Título de Cidadania Petropolitana": 2,
-     "Encaminhamento do Prêmio Chico Mendes": 2,
-     "Encaminhamento do Prêmio de Destaque Rural": 2,
-     "Encaminhamento do Prêmio Dr. Oswaldo Cruz": 2,
-     "Encaminhamento para o Prêmio Dra. Zilda Arns": 2,
-     "Prêmio Ivan Xavier": 2,
-     "Encaminhamento de Diploma de HONRA AO MÉRITO": 1,
-     "Encaminhamento de Título de CIDADÃO BENEMÉRITO": 1
-    }
-   },
-   "registro_mandato_2025": {
-    "titular": true,
-    "observacao": "",
-    "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/25"
-   },
    "categorias": {
     "pedidos": {
-     "lista": 1559,
+     "lista": 1584,
      "sem_lista": 0,
      "sem_lista_tipos": {}
     },
@@ -2589,58 +2650,6 @@
      "sem_lista": 0,
      "sem_lista_tipos": {}
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 335704.45,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2025-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 6075.0,
-    "viagens": [
-     {
-      "saida": "2026-11-17",
-      "retorno": "2026-11-19",
-      "destino": "BRASILIA / DF",
-      "dias": 3,
-      "valor": 6075.0,
-      "empenho": "240/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS PARA OS DIAS 17,18,19 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1274/2026. PARA REUINÃO COM PARLAMENTAR"
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -2732,6 +2741,58 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/13"
    },
+   "diarias": {
+    "total": 6075.0,
+    "viagens": [
+     {
+      "saida": "2025-09-22",
+      "retorno": "2025-09-26",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "379/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASÍLIA - DF, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 975/2024. PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 335704.45,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2021-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 30,
@@ -2792,58 +2853,6 @@
       "Requerimento": 6
      }
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 335704.45,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2021-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 6075.0,
-    "viagens": [
-     {
-      "saida": "2025-09-22",
-      "retorno": "2025-09-26",
-      "destino": "BRASILIA / DF",
-      "dias": 3,
-      "valor": 6075.0,
-      "empenho": "379/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASÍLIA - DF, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 975/2024. PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -2928,6 +2937,76 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/22"
    },
+   "diarias": {
+    "total": 12150.0,
+    "viagens": [
+     {
+      "saida": "2026-06-29",
+      "retorno": "2026-06-30",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "139/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS29 E 30 DE JUNHO DE 2026, CONFORME PROCESSO ADM CMP 770/2026 PARTICIPAR DO ENCONTRO NACIONAL DE PARLAMENTARES MUNICIPAIS E ESTADUAIS DO BRASIL- MAIS MULHERES MAIS DIREITOS"
+     },
+     {
+      "saida": "2025-10-22",
+      "retorno": "2025-10-25",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "407/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 22 a 25 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1053/2025.PARTICIPAR DA CONFERENCIA NACIONAL DOS DIREITO DAS PESSOAS LGBTQIA+"
+     },
+     {
+      "saida": "2025-10-17",
+      "retorno": "2025-10-18",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "395/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 17 E 18 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1052/2025.COM O OBJETIVO DE TRATAR DE AÇÕES VOLTADAS À POPULARIZAÇÃO DA CIENCIA NO MUNICIPIO DE PETROPOLIS"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 335704.45,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2025-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 162,
@@ -2992,82 +3071,12 @@
       "Requerimento": 5
      }
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 335704.45,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2025-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 12150.0,
-    "viagens": [
-     {
-      "saida": "2026-06-29",
-      "retorno": "2026-06-30",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "139/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS29 E 30 DE JUNHO DE 2026, CONFORME PROCESSO ADM CMP 770/2026 PARTICIPAR DO ENCONTRO NACIONAL DE PARLAMENTARES MUNICIPAIS E ESTADUAIS DO BRASIL- MAIS MULHERES MAIS DIREITOS"
-     },
-     {
-      "saida": "2025-10-22",
-      "retorno": "2025-10-25",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "407/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 22 a 25 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1053/2025.PARTICIPAR DA CONFERENCIA NACIONAL DOS DIREITO DAS PESSOAS LGBTQIA+"
-     },
-     {
-      "saida": "2025-10-17",
-      "retorno": "2025-10-18",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "395/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 17 E 18 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1052/2025.COM O OBJETIVO DE TRATAR DE AÇÕES VOLTADAS À POPULARIZAÇÃO DA CIENCIA NO MUNICIPIO DE PETROPOLIS"
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
    "slug": "thiago-damaceno",
-   "nome": "Thiago Damaceno",
-   "nome_completo": "Thiago Damaceno",
+   "nome": "THIAGO DAMACENO",
+   "nome_completo": "THIAGO DAMACENO",
    "partido": "PSDB",
    "foto": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/2045202024/190001956411/58777",
    "sicam_id": 74,
@@ -3137,6 +3146,58 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/23"
    },
+   "diarias": {
+    "total": 4050.0,
+    "viagens": [
+     {
+      "saida": "2026-08-13",
+      "retorno": "2026-08-14",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "172/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 13 e 14 DE AGOSTO DE 2026, CONFORME PROCESSO ADM CMP 1018/2026.PARTICIPAR DE REUNIÃO JUNTO AO GABINETE DE DEPUTADO E PARTICIPAR DE REUNIÃO JUNTO A ANTT"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 14888.87
+    },
+    "total_bruto": 335704.45,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2025-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 668,
@@ -3200,58 +3261,6 @@
       "Requerimento": 2
      }
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 14888.87
-    },
-    "total_bruto": 335704.45,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2025-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 4050.0,
-    "viagens": [
-     {
-      "saida": "2026-08-13",
-      "retorno": "2026-08-14",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "172/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 13 e 14 DE AGOSTO DE 2026, CONFORME PROCESSO ADM CMP 1018/2026.PARTICIPAR DE REUNIÃO JUNTO AO GABINETE DE DEPUTADO E PARTICIPAR DE REUNIÃO JUNTO A ANTT"
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -3324,6 +3333,94 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/26"
    },
+   "diarias": {
+    "total": 22275.0,
+    "viagens": [
+     {
+      "saida": "2026-05-12",
+      "retorno": "2026-05-13",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "105/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 588/2026. AQUISIÇÃO DE EMENDAS ORÇAMENTARIAS ESSENCIAIS AOS SERVIÇOS PUBLICOS"
+     },
+     {
+      "saida": "2026-03-04",
+      "retorno": "2026-03-05",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "61/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 04 e 05 DE MARÇO DE 2026, CONFORME PROCESSO ADM CMP 304/2026. A VIAGEM TEM POR OBJETIVO CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO ATRAVES DE REUNIÕES AGENDADAS COM PARLAMENTARES"
+     },
+     {
+      "saida": "2025-12-02",
+      "retorno": "2025-12-03",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "440/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 02 e 03 DE DEZEMBRO DE 2025, CONFORME PROCESSO ADM CMP 1334/2025, PARA REALIZAR AGENDA COM DEPUTADOS"
+     },
+     {
+      "saida": "2025-10-13",
+      "retorno": "2025-10-15",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "394/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 13 E 15 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1108/2025. CAPTAR EMENDAS EXTRAS PARA O MUNICIPIO"
+     },
+     {
+      "saida": "2025-04-08",
+      "retorno": "2025-04-10",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "260/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 384/2025. PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 14888.87,
+     "2026-03": 14888.87,
+     "2026-04": 14888.87,
+     "2026-05": 14888.87,
+     "2026-06": 14888.87,
+     "2026-07": 14888.87,
+     "2026-08": 14888.87,
+     "2026-09": 14888.87,
+     "2026-10": 14888.87,
+     "2026-11": 17370.35
+    },
+    "total_bruto": 338185.93,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2025-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 218,
@@ -3384,94 +3481,6 @@
       "Requerimento": 2
      }
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 14888.87,
-     "2026-03": 14888.87,
-     "2026-04": 14888.87,
-     "2026-05": 14888.87,
-     "2026-06": 14888.87,
-     "2026-07": 14888.87,
-     "2026-08": 14888.87,
-     "2026-09": 14888.87,
-     "2026-10": 14888.87,
-     "2026-11": 17370.35
-    },
-    "total_bruto": 338185.93,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2025-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 22275.0,
-    "viagens": [
-     {
-      "saida": "2026-05-12",
-      "retorno": "2026-05-13",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "105/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS, CONFORME PROCESSO ADM CMP 588/2026. AQUISIÇÃO DE EMENDAS ORÇAMENTARIAS ESSENCIAIS AOS SERVIÇOS PUBLICOS"
-     },
-     {
-      "saida": "2026-03-04",
-      "retorno": "2026-03-05",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "61/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 04 e 05 DE MARÇO DE 2026, CONFORME PROCESSO ADM CMP 304/2026. A VIAGEM TEM POR OBJETIVO CONSEGUIR EMENDAS EXTRAS PARA O MUNICIPIO ATRAVES DE REUNIÕES AGENDADAS COM PARLAMENTARES"
-     },
-     {
-      "saida": "2025-12-02",
-      "retorno": "2025-12-03",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "440/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 02 e 03 DE DEZEMBRO DE 2025, CONFORME PROCESSO ADM CMP 1334/2025, PARA REALIZAR AGENDA COM DEPUTADOS"
-     },
-     {
-      "saida": "2025-10-13",
-      "retorno": "2025-10-15",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "394/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 13 E 15 DE OUTUBRO DE 2025, CONFORME PROCESSO ADM CMP 1108/2025. CAPTAR EMENDAS EXTRAS PARA O MUNICIPIO"
-     },
-     {
-      "saida": "2025-04-08",
-      "retorno": "2025-04-10",
-      "destino": "BRASILIA / DF",
-      "dias": 3,
-      "valor": 6075.0,
-      "empenho": "260/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3 (TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 384/2025. PARTICIPAR DE REUNIÃO COM PARLAMENTARES"
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   },
   {
@@ -3542,6 +3551,59 @@
     "observacao": "",
     "fonte": "https://sapl.petropolis.rj.leg.br/parlamentar/27"
    },
+   "diarias": {
+    "total": 10125.0,
+    "viagens": [
+     {
+      "saida": "2026-11-24",
+      "retorno": "2026-11-25",
+      "destino": "BRASILIA / DF",
+      "dias": 2,
+      "valor": 4050.0,
+      "empenho": "245/2026",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 24 e 25 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1409/2026. PARA REUINÃO COM PARLAMENTARES"
+     },
+     {
+      "saida": "2025-08-26",
+      "retorno": "2025-08-28",
+      "destino": "BRASILIA / DF",
+      "dias": 3,
+      "valor": 6075.0,
+      "empenho": "365/2025",
+      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3(TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 919/2025 PARTICIPAR DE REUNIÃO CUJO ESCOPO PRINCIPAL É O DETALHAMENTO DE METAS A SEREM PERSEGUIDAS EM 2026"
+     }
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
+   },
+   "salario": {
+    "subsidio_atual": 14888.87,
+    "meses": {
+     "2025-01": 13737.88,
+     "2025-02": 14916.6,
+     "2025-03": 14327.24,
+     "2025-04": 14327.24,
+     "2025-05": 14327.24,
+     "2025-06": 14327.24,
+     "2025-07": 14327.24,
+     "2025-08": 14327.24,
+     "2025-09": 14327.24,
+     "2025-10": 14327.24,
+     "2025-11": 14327.24,
+     "2025-12": 14327.24,
+     "2026-01": 14888.87,
+     "2026-02": 4962.96,
+     "2026-11": 8685.17
+    },
+    "total_bruto": 200463.88,
+    "ultimo_mes": "2026-11",
+    "periodos": [
+     [
+      "2025-01-01",
+      null
+     ]
+    ],
+    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
+   },
    "categorias": {
     "pedidos": {
      "lista": 442,
@@ -3603,69 +3665,7 @@
      "sem_lista": 0,
      "sem_lista_tipos": {}
     }
-   },
-   "salario": {
-    "subsidio_atual": 14888.87,
-    "meses": {
-     "2025-01": 13737.88,
-     "2025-02": 14916.6,
-     "2025-03": 14327.24,
-     "2025-04": 14327.24,
-     "2025-05": 14327.24,
-     "2025-06": 14327.24,
-     "2025-07": 14327.24,
-     "2025-08": 14327.24,
-     "2025-09": 14327.24,
-     "2025-10": 14327.24,
-     "2025-11": 14327.24,
-     "2025-12": 14327.24,
-     "2026-01": 14888.87,
-     "2026-02": 4962.96,
-     "2026-11": 8685.17
-    },
-    "total_bruto": 200463.88,
-    "ultimo_mes": "2026-11",
-    "periodos": [
-     [
-      "2025-01-01",
-      null
-     ]
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
-   },
-   "diarias": {
-    "total": 10125.0,
-    "viagens": [
-     {
-      "saida": "2026-11-24",
-      "retorno": "2026-11-25",
-      "destino": "BRASILIA / DF",
-      "dias": 2,
-      "valor": 4050.0,
-      "empenho": "245/2026",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 2 (DUAS) DIÁRIAS PARA OS DIAS 24 e 25 DE NOVEMBRO DE 2026, CONFORME PROCESSO ADM CMP 1409/2026. PARA REUINÃO COM PARLAMENTARES"
-     },
-     {
-      "saida": "2025-08-26",
-      "retorno": "2025-08-28",
-      "destino": "BRASILIA / DF",
-      "dias": 3,
-      "valor": 6075.0,
-      "empenho": "365/2025",
-      "motivo": "DESPESA DE VIAGEM PARA BRASILIA, REFERENTE A 3(TRÊS) DIÁRIAS, CONFORME PROCESSO ADM CMP 919/2025 PARTICIPAR DE REUNIÃO CUJO ESCOPO PRINCIPAL É O DETALHAMENTO DE METAS A SEREM PERSEGUIDAS EM 2026"
-     }
-    ],
-    "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/diarias"
    }
   }
- ],
- "salarios": {
-  "total_diarias": 141750.0,
-  "viagens": 30,
-  "total_bruto": 5022443.13,
-  "primeiro_mes": "2025-01",
-  "ultimo_mes": "2026-11",
-  "subsidio_atual": 14888.87,
-  "fonte": "https://cmpetropolis.eloweb.net/portaltransparencia/1/servidores"
- }
+ ]
 }
